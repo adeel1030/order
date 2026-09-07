@@ -584,7 +584,11 @@ async function submitPublicOrder(orderPayload){
     body: JSON.stringify({ secret: ORDEROPS_SECRET, order: orderPayload })
   });
   const json = await res.json();
-  if(json.ok === false) throw new Error(json.error || 'Order submission failed');
+  if(json.ok === false){
+    const err = new Error(json.error || 'Order submission failed');
+    err.serverSaidNo = true; // Round 23 -- see submitToOrderOps' catch
+    throw err;
+  }
   return json; // {ok:true, orderId}
 }
 // ADDED (reconciliation pass, same day): publicTrackOrder replaces the old
@@ -1165,10 +1169,10 @@ function trackOrderSummaryHtml(order){
   return `
     <div class="track-order-card" style="padding:14px 16px;">
       <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;">
-        <div style="font-weight:700;font-size:14px;">${order.customerName||'—'}</div>
+        <div style="font-weight:700;font-size:14px;">${esc(order.customerName||'—')}</div>
         <span class="track-status-banner ${status}" style="margin:0;padding:5px 10px;font-size:11px;white-space:nowrap;">${TRACK_STAGE_LABEL[status] || (status==='rejected'?'Rejected':status)}</span>
       </div>
-      <div class="track-order-date" style="margin:4px 0 0;">${order.orderNumber ? '#'+order.orderNumber+' · ' : ''}${new Date(order.createdAt).toLocaleDateString(undefined,{day:'2-digit',month:'short',year:'numeric'})}</div>
+      <div class="track-order-date" style="margin:4px 0 0;">${order.orderNumber ? '#'+esc(order.orderNumber)+' · ' : ''}${new Date(order.createdAt).toLocaleDateString(undefined,{day:'2-digit',month:'short',year:'numeric'})}</div>
     </div>`;
 }
 
@@ -1519,7 +1523,13 @@ function verifyBlockHtml(){
   // never the real phone number -- so this reads the hasPhone BOOLEAN
   // instead of inspecting the customer's raw phone number directly (that
   // field no longer exists on pendingMatch at all pre-verification).
-  const hasPhone = pendingMatch && pendingMatch.hasPhone;
+  // SECURITY FIX (Round 23 audit): `hasPhone` is no longer sent by the server
+  // -- it published exactly which real customers had a blank phone field, i.e.
+  // a target list for the (now removed) name-only account-takeover path. The
+  // digit-entry step is simply always shown; if the party genuinely has no
+  // number on file the verify call fails and "Not me" takes them to the
+  // new-customer flow, which is the same place the old no-phone branch led.
+  const hasPhone = pendingMatch && (pendingMatch.hasPhone !== false);
   return `<div class="verify-block">
     <div style="font-weight:700;font-size:12.5px;margin-bottom:6px;">🔒 Confirm it's you</div>
     <div style="font-size:12px;color:var(--ink-soft);margin-bottom:8px;">${hasPhone?`Enter the <b>last 4 digits</b> of the WhatsApp number on file for "${esc(pendingMatch.name)}".`:`No WhatsApp number is on file for "${esc(pendingMatch.name)}" — can't verify this match.`}</div>
@@ -1714,10 +1724,24 @@ async function submitToOrderOps(preGeneratedId){
     return { id: result.orderId || preGeneratedId, dayKey };
   }catch(e){
     console.error('Order submission failed', e);
+    // BUGFIX (Round 23 audit): this used to return a bare null, so every
+    // server-side REJECTION (rate limited, invalid phone, item validation)
+    // was shown to the customer as "maybe a network issue" with a Try again
+    // button -- and because the retry deliberately reuses the same
+    // pendingOrderId, a rate-limited customer could retry forever and never
+    // succeed, while believing the problem was their connection. The real
+    // reason is now carried out so showOrderFailure can say what actually
+    // happened. `serverSaidNo` distinguishes "the server rejected this"
+    // (retrying unchanged will not help) from "the request never landed".
+    lastSubmitError = (e && e.message) ? String(e.message) : '';
+    lastSubmitWasServerRejection = !!(e && e.serverSaidNo);
     // Non-fatal: the WhatsApp message still goes out even if this fails.
     return null;
   }
 }
+// Round 23: set by submitToOrderOps' catch, read by showOrderFailure.
+let lastSubmitError = '';
+let lastSubmitWasServerRejection = false;
 
 // GPS is mandatory for every order — captured right when the review screen
 // opens (not on final submit) so it's already resolved by the time the
@@ -1851,6 +1875,17 @@ function openOrderConfirm(){
     });
   });
 
+  // BUGFIX (Round 23 audit): double-tapping "Submit Order" -- routine on a slow
+  // phone, at the very last step of the funnel -- used to append a SECOND
+  // overlay with the same element ids. document.getElementById then returned
+  // the hidden bottom one, so every handler binding and every later
+  // updateLocationStatusUI() call (which is what ENABLES the submit button)
+  // targeted the invisible sheet: the visible one's submit button stayed
+  // disabled forever and its "‹ Edit order" had no listener at all. The
+  // customer was stuck on a dead review sheet -- a directly lost order.
+  // showAlert already guards itself this way; this never did.
+  const existingOverlay = document.getElementById('orderConfirmOverlay');
+  if(existingOverlay) existingOverlay.remove();
   const overlay = document.createElement('div');
   overlay.className = 'confirm-overlay';
   overlay.id = 'orderConfirmOverlay';
@@ -1942,7 +1977,9 @@ function showOrderFailure(){
     <div style="text-align:center;padding:10px 0 4px;">
       <div style="font-size:38px;margin-bottom:10px;">⚠️</div>
       <h2>Order not submitted</h2>
-      <p class="sub">Something went wrong sending your order to the company (maybe a network issue). We opened WhatsApp with your order details as a backup — please make sure that message actually sends. Your order details are still here, so you can try again.</p>
+      <p class="sub">${lastSubmitError && lastSubmitWasServerRejection
+        ? esc(lastSubmitError)
+        : 'Something went wrong sending your order to the company (maybe a network issue).'} We opened WhatsApp with your order details as a backup — please make sure that message actually sends. Your order details are still here${lastSubmitWasServerRejection ? ', so you can fix the problem above and try again' : ', so you can try again'}.</p>
       <button type="button" class="btn-submit-final" id="retrySubmitBtn" style="width:100%;">Try again</button>
       <button type="button" class="btn-edit-order" id="editAfterFailBtn" style="width:100%;margin-top:8px;">‹ Edit order</button>
     </div>
