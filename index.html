@@ -7,9 +7,11 @@
 <link rel="apple-touch-icon" href="icon-512.png">
 <title>Order - M A Products INDIA</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
+    --f-body:'Inter','Noto Sans Devanagari',sans-serif;
+    --f-head:'Fraunces','Noto Sans Devanagari',serif;
     --bg:#F1EFE4;
     --bg-warm:#EBE6D3;
     --card:#FFFFFF;
@@ -34,7 +36,7 @@
       radial-gradient(ellipse 900px 500px at 15% -5%, var(--bg-warm), transparent 60%),
       var(--bg);
     color:var(--ink);
-    font-family:'Inter',sans-serif;
+    font-family:var(--f-body);
     padding:24px 16px 130px;
   }
   .wrap{max-width:560px;margin:0 auto;}
@@ -62,7 +64,7 @@
     padding:5px; margin:0 auto 10px;
   }
   .brand h1{
-    font-family:'Fraunces',serif;
+    font-family:var(--f-head);
     font-optical-sizing:auto;
     font-size:25px;
     font-weight:700;
@@ -87,7 +89,7 @@
   }
   .search-box input{
     width:100%;padding:12px 40px 12px 14px;border:1.5px solid var(--border);border-radius:12px;
-    font-family:'Inter',sans-serif;font-size:14px;background:var(--card);
+    font-family:var(--f-body);font-size:14px;background:var(--card);
     box-shadow:0 1px 2px rgba(36,42,30,0.03);
     transition:border-color .15s ease;
   }
@@ -111,7 +113,7 @@
   }
   .meta-fields input{
     padding:9px 12px;border:1.5px solid var(--border);border-radius:10px;
-    font-family:'Inter',sans-serif;font-size:14px;width:100%;
+    font-family:var(--f-body);font-size:14px;width:100%;
     background:var(--row-alt);
     transition:border-color .15s ease, background .15s ease;
   }
@@ -138,7 +140,7 @@
   }
   .verify-block input{
     padding:9px 12px;border:1.5px solid var(--border);border-radius:10px;
-    font-family:'Inter',sans-serif;font-size:16px;width:100%;letter-spacing:0.2em;text-align:center;
+    font-family:var(--f-body);font-size:16px;width:100%;letter-spacing:0.2em;text-align:center;
     background:#fff;
   }
   .required-mark{color:var(--red);}
@@ -156,7 +158,7 @@
     background:var(--green);
     color:#fff;
     padding:12px 16px 12px 18px;
-    font-family:'Fraunces',serif;
+    font-family:var(--f-head);
     font-weight:600;
     font-size:15.5px;
     display:flex;
@@ -175,7 +177,7 @@
   .cat-badge{
     background:var(--gold);
     color:#fff;
-    font-family:'Inter',sans-serif;
+    font-family:var(--f-body);
     font-size:11px;
     font-weight:700;
     padding:3px 9px;
@@ -213,7 +215,7 @@
   th.num{text-align:center;}
   input.qty-input{
     width:48px;padding:7px 4px;border:1.5px solid var(--border);border-radius:8px;
-    font-family:'Inter',sans-serif;font-size:13px;text-align:center;font-weight:600;
+    font-family:var(--f-body);font-size:13px;text-align:center;font-weight:600;
     transition:border-color .15s ease;
   }
   input.qty-input:focus{outline:none;border-color:var(--green);}
@@ -239,7 +241,7 @@
   .sum-row.total{
     border-top:2px solid var(--green-dark);
     margin-top:6px;padding-top:12px;
-    font-family:'Fraunces',serif;
+    font-family:var(--f-head);
     font-weight:700;font-size:18px;color:var(--green-dark);
   }
 
@@ -249,7 +251,7 @@
   }
   .btn-reset{
     background:transparent;color:var(--ink-soft);border:1.5px solid var(--border);
-    font-family:'Inter',sans-serif;font-weight:600;font-size:13px;
+    font-family:var(--f-body);font-weight:600;font-size:13px;
     padding:10px 20px;border-radius:9px;cursor:pointer;
   }
   .btn-reset:hover{border-color:var(--ink-soft);color:var(--ink);}
@@ -270,13 +272,13 @@
   .sticky-total{flex:1;min-width:0;}
   .sticky-total .label{font-size:10px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:0.05em;font-weight:700;}
   .sticky-total .value{
-    font-family:'Fraunces',serif;font-weight:700;font-size:17px;color:var(--green-dark);
+    font-family:var(--f-head);font-weight:700;font-size:17px;color:var(--green-dark);
     white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
   }
   .btn-wa{
     display:flex;align-items:center;gap:8px;
     background:var(--wa);color:#fff;border:none;
-    font-family:'Inter',sans-serif;font-weight:700;font-size:14.5px;
+    font-family:var(--f-body);font-weight:700;font-size:14.5px;
     padding:13px 20px;border-radius:12px;cursor:pointer;
     box-shadow:0 4px 14px -4px rgba(37,211,102,0.55);
     transition:background .15s ease, transform .1s ease;
@@ -301,45 +303,45 @@
   }
   @keyframes formAlertPop{ from{transform:scale(0.9);opacity:0;} to{transform:scale(1);opacity:1;} }
   .form-alert-icon{font-size:32px;margin-bottom:10px;}
-  .form-alert-message{font-family:'Inter',sans-serif;font-size:14px;color:var(--ink);line-height:1.5;margin-bottom:18px;white-space:pre-line;}
+  .form-alert-message{font-family:var(--f-body);font-size:14px;color:var(--ink);line-height:1.5;margin-bottom:18px;white-space:pre-line;}
   .form-alert-ok-btn{
     background:var(--red);color:#fff;border:none;border-radius:11px;padding:11px 32px;
-    font-family:'Inter',sans-serif;font-weight:800;font-size:14px;cursor:pointer;width:100%;
+    font-family:var(--f-body);font-weight:800;font-size:14px;cursor:pointer;width:100%;
   }
   .form-alert-ok-btn:active{transform:scale(0.96);}
 
   .track-order-btn{
     position:absolute;top:16px;right:16px;z-index:5;
     background:var(--green-pale);color:var(--green-dark);border:1px solid var(--border);
-    font-family:'Inter',sans-serif;font-weight:700;font-size:11.5px;padding:8px 12px;border-radius:10px;cursor:pointer;
+    font-family:var(--f-body);font-weight:700;font-size:11.5px;padding:8px 12px;border-radius:10px;cursor:pointer;
   }
   .track-order-btn:active{transform:scale(0.96);}
   .track-company-header{text-align:center;padding:16px 10px 18px;border-bottom:2px solid var(--gold);margin-bottom:16px;}
   .track-company-logo{width:48px;height:48px;border-radius:12px;object-fit:contain;background:#fff;border:1px solid var(--border);padding:4px;margin:0 auto 8px;display:block;}
-  .track-company-name{font-family:'Fraunces',serif;font-weight:700;font-size:15px;color:var(--green-dark);}
+  .track-company-name{font-family:var(--f-head);font-weight:700;font-size:15px;color:var(--green-dark);}
   .track-company-meta{font-size:10.5px;color:var(--ink-soft);margin-top:2px;}
   .track-back-btn{
-    background:none;border:none;color:var(--ink-soft);font-family:'Inter',sans-serif;font-weight:600;font-size:12.5px;
+    background:none;border:none;color:var(--ink-soft);font-family:var(--f-body);font-weight:600;font-size:12.5px;
     cursor:pointer;padding:6px 0;margin-bottom:14px;display:inline-flex;align-items:center;gap:4px;
   }
   .track-search-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:22px 20px;text-align:center;}
-  .track-search-card h2{font-family:'Fraunces',serif;font-weight:700;font-size:17px;margin:0 0 4px;}
+  .track-search-card h2{font-family:var(--f-head);font-weight:700;font-size:17px;margin:0 0 4px;}
   .track-search-card .sub{font-size:12.5px;color:var(--ink-soft);margin:0 0 16px;}
   .track-phone-row{display:flex;gap:8px;}
-  .track-phone-row input{flex:1;padding:12px 14px;border:1.5px solid var(--border);border-radius:11px;font-family:'Inter',sans-serif;font-size:14px;}
+  .track-phone-row input{flex:1;padding:12px 14px;border:1.5px solid var(--border);border-radius:11px;font-family:var(--f-body);font-size:14px;}
   .track-search-btn{background:var(--green);color:#fff;border:none;border-radius:11px;padding:0 18px;font-weight:700;font-size:13px;cursor:pointer;}
   .track-search-btn:disabled{background:#B8B7A9;}
 
   .track-state-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:26px 20px;text-align:center;}
   .track-state-icon{font-size:34px;margin-bottom:10px;}
-  .track-state-title{font-family:'Fraunces',serif;font-weight:700;font-size:16px;margin-bottom:6px;}
+  .track-state-title{font-family:var(--f-head);font-weight:700;font-size:16px;margin-bottom:6px;}
   .track-state-desc{font-size:12.5px;color:var(--ink-soft);line-height:1.5;}
   .track-spinner{width:32px;height:32px;border-radius:50%;border:4px solid var(--border);border-top-color:var(--green);margin:0 auto 12px;animation:trackSpin .8s linear infinite;}
   @keyframes trackSpin{to{transform:rotate(360deg);}}
 
   .track-order-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px 16px;margin-bottom:12px;}
   .track-order-num{font-size:10.5px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:0.04em;margin-bottom:2px;}
-  .track-greeting{font-family:'Fraunces',serif;font-weight:700;font-size:16px;margin-bottom:2px;}
+  .track-greeting{font-family:var(--f-head);font-weight:700;font-size:16px;margin-bottom:2px;}
   .track-party-details{background:var(--bg-warm);border:1px solid var(--border);border-radius:11px;padding:10px 12px;margin:10px 0 14px;}
   .track-detail-row{display:flex;justify-content:space-between;gap:10px;font-size:11.5px;padding:4px 0;}
   .track-detail-row span:first-child{color:var(--ink-soft);flex:0 0 auto;}
@@ -376,7 +378,7 @@
   }
   @keyframes confirmUp{from{transform:translateY(24px);opacity:0.6;}to{transform:translateY(0);opacity:1;}}
   .confirm-sheet h2{
-    font-family:'Fraunces',serif;font-weight:700;font-size:19px;color:var(--green-dark);margin:0 0 4px;
+    font-family:var(--f-head);font-weight:700;font-size:19px;color:var(--green-dark);margin:0 0 4px;
   }
   .confirm-sheet .sub{font-size:12.5px;color:var(--ink-soft);margin:0 0 16px;}
   .confirm-party{
@@ -392,27 +394,27 @@
   .confirm-item-name{font-weight:600;}
   .confirm-item-qty{font-weight:700;color:var(--green-dark);white-space:nowrap;}
   .confirm-total-row{
-    display:flex;justify-content:space-between;padding:12px 14px;font-family:'Fraunces',serif;font-weight:700;font-size:15px;color:var(--green-dark);
+    display:flex;justify-content:space-between;padding:12px 14px;font-family:var(--f-head);font-weight:700;font-size:15px;color:var(--green-dark);
     border-top:2px solid var(--green-dark);
   }
   .confirm-actions{display:flex;gap:10px;}
   .btn-edit-order{
     flex:1;background:transparent;color:var(--ink-soft);border:1.5px solid var(--border);
-    font-family:'Inter',sans-serif;font-weight:600;font-size:13.5px;padding:13px 16px;border-radius:12px;cursor:pointer;
+    font-family:var(--f-body);font-weight:600;font-size:13.5px;padding:13px 16px;border-radius:12px;cursor:pointer;
   }
   .btn-submit-final{
     flex:2;background:var(--green);color:#fff;border:none;
-    font-family:'Inter',sans-serif;font-weight:700;font-size:14.5px;padding:13px 16px;border-radius:12px;cursor:pointer;
+    font-family:var(--f-body);font-weight:700;font-size:14.5px;padding:13px 16px;border-radius:12px;cursor:pointer;
   }
   .btn-submit-final:disabled{background:#B8B7A9;cursor:not-allowed;}
-  .confirm-location{border-radius:11px;padding:10px 12px;font-size:12.5px;font-family:'Inter',sans-serif;text-align:center;margin:4px 0 12px;}
+  .confirm-location{border-radius:11px;padding:10px 12px;font-size:12.5px;font-family:var(--f-body);text-align:center;margin:4px 0 12px;}
   .confirm-location.pending{background:var(--row-alt);color:var(--ink-soft);}
   .confirm-location.success{background:#E4F3E8;color:var(--green-dark);font-weight:700;}
   .confirm-location.error{background:#FCE2DF;color:#8A2E24;}
   .confirm-location.skipped{background:var(--row-alt);color:var(--ink-soft);}
   .confirm-location.skipped a{color:var(--primary);font-weight:700;}
-  .location-retry-btn{margin-top:6px;background:#8A2E24;color:#fff;border:none;border-radius:9px;padding:8px 16px;font-family:'Inter',sans-serif;font-weight:700;font-size:12px;cursor:pointer;}
-  .location-skip-btn{margin-top:6px;margin-left:6px;background:transparent;color:#8A2E24;border:1.5px solid #8A2E24;border-radius:9px;padding:7px 14px;font-family:'Inter',sans-serif;font-weight:700;font-size:12px;cursor:pointer;}
+  .location-retry-btn{margin-top:6px;background:#8A2E24;color:#fff;border:none;border-radius:9px;padding:8px 16px;font-family:var(--f-body);font-weight:700;font-size:12px;cursor:pointer;}
+  .location-skip-btn{margin-top:6px;margin-left:6px;background:transparent;color:#8A2E24;border:1.5px solid #8A2E24;border-radius:9px;padding:7px 14px;font-family:var(--f-body);font-weight:700;font-size:12px;cursor:pointer;}
   /* ---------- LR view dialog (tracking page) ---------- */
   .lr-view-overlay{
     position:fixed;inset:0;background:rgba(20,26,16,0.65);display:flex;align-items:center;justify-content:center;
@@ -426,20 +428,68 @@
   .lr-download-btn{
     flex:1;display:flex;align-items:center;justify-content:center;gap:6px;
     background:var(--green);color:#fff;border:none;border-radius:10px;padding:11px 14px;
-    font-family:'Inter',sans-serif;font-weight:700;font-size:13px;text-decoration:none;cursor:pointer;
+    font-family:var(--f-body);font-weight:700;font-size:13px;text-decoration:none;cursor:pointer;
   }
   .lr-download-btn:active{transform:scale(0.97);}
   .lr-view-close{
     flex:0 0 auto;background:var(--row-alt);color:var(--ink-soft);border:1.5px solid var(--border);
     width:38px;height:38px;border-radius:10px;font-size:15px;cursor:pointer;
   }
-  .lr-view-number{font-family:'Inter',sans-serif;font-size:12.5px;color:var(--ink-soft);margin-bottom:10px;}
+  .lr-view-number{font-family:var(--f-body);font-size:12.5px;color:var(--ink-soft);margin-bottom:10px;}
   .lr-view-number b{color:var(--ink);}
   .lr-view-img{width:100%;border-radius:11px;border:1px solid var(--border);display:block;}
 
   @media (prefers-reduced-motion: reduce){
     html{scroll-behavior:auto;}
     .btn-wa{transition:none;}
+  }
+
+  /* ---------- ROUND 127 ---------- */
+  html[lang="hi"]{ --f-body:'Noto Sans Devanagari','Inter',sans-serif; --f-head:'Noto Sans Devanagari','Fraunces',serif; }
+  html[lang="ur"]{ --f-body:'Noto Nastaliq Urdu','Inter',sans-serif; --f-head:'Noto Nastaliq Urdu','Fraunces',serif; }
+  html[lang="ur"] body{ line-height:1.9; }
+  html[lang="ur"] .track-stage .lbl, html[lang="ur"] th{ line-height:1.6; }
+  .ic{ width:1.15em; height:1.15em; display:inline-block; vertical-align:-0.2em; flex:0 0 auto; }
+  .lang-switch{ display:flex; justify-content:flex-end; gap:4px; margin:0 0 10px; }
+  .lang-btn{ border:1px solid var(--border); background:var(--card); color:var(--ink-soft); border-radius:999px; padding:5px 11px; font-size:12px; font-weight:700; cursor:pointer; font-family:var(--f-body); line-height:1.3; }
+  .lang-btn.on{ background:var(--green); border-color:var(--green); color:#fff; }
+  .lang-btn[lang="hi"]{ font-family:'Noto Sans Devanagari',sans-serif; } .lang-btn[lang="ur"]{ font-family:'Noto Nastaliq Urdu',serif; }
+  /* phone numbers, address and GSTIN stay left-to-right in Urdu */
+  .brand .addr, .track-company-meta{ direction:ltr; unicode-bidi:isolate; }
+  .head-actions{ display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin:-6px 0 18px; }
+  .head-actions .track-order-btn{ position:static; display:inline-flex; align-items:center; gap:6px; }
+  .track-status-banner.hold{ background:#EEEAE0; color:#5B5442; }
+  .track-status-banner .ic{ margin-inline-end:4px; }
+  .plan-box{ display:flex; align-items:center; gap:8px; background:#E9F1FB; color:#1E4D8C; border-radius:11px; padding:10px 12px; font-size:12.5px; margin:-4px 0 12px; }
+  .plan-box.small{ margin:8px 0 0; padding:6px 10px; font-size:11.5px; }
+  .sum-extra{ font-size:11.5px; color:var(--ink-soft); margin-top:4px; display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
+  .last-order-btn{ margin-top:8px; display:inline-flex; align-items:center; gap:6px; background:var(--card); border:1.5px solid var(--green); color:var(--green-dark); font-weight:700; font-size:12.5px; border-radius:10px; padding:8px 12px; cursor:pointer; font-family:var(--f-body); }
+  .last-order-btn:disabled{ opacity:.6; }
+  .last-order-msg{ font-size:12px; color:var(--green-dark); margin-top:6px; }
+  .share-btn{ display:flex; width:100%; align-items:center; justify-content:center; gap:8px; background:var(--wa); color:#fff; border:none; border-radius:11px; padding:11px; font-weight:700; font-size:13px; cursor:pointer; font-family:var(--f-body); margin-bottom:10px; }
+  .vf-form{ display:flex; flex-direction:column; gap:6px; text-align:start; }
+  .vf-l{ font-size:11.5px; font-weight:700; color:var(--ink-soft); margin-top:4px; }
+  .vf-form input{ padding:12px 14px; border:1.5px solid var(--border); border-radius:11px; font-size:15px; font-family:ui-monospace,Menlo,Consolas,monospace; letter-spacing:.03em; text-transform:uppercase; direction:ltr; }
+  .vf-go{ margin-top:10px; padding:12px 18px; display:inline-flex; align-items:center; justify-content:center; gap:6px; font-size:14px; }
+  .vf-card h2{ display:flex; align-items:center; justify-content:center; gap:8px; }
+  .vr-card{ border-radius:16px; padding:16px; border:2px solid var(--border); background:var(--card); }
+  .vr-ok{ border-color:#3D8B4F; background:#EEF7EF; } .vr-warn{ border-color:#C99A2E; background:#FBF4E2; }
+  .vr-bad{ border-color:var(--red); background:#FBEAE8; } .vr-rep{ border-color:#2E5FA3; background:#E9F1FB; }
+  .vr-head{ display:flex; gap:12px; align-items:flex-start; } .vr-head > .ic{ width:34px; height:34px; }
+  .vr-ok .vr-head > .ic{ color:#2E7A3F; } .vr-warn .vr-head > .ic{ color:#9A6E0A; } .vr-bad .vr-head > .ic{ color:var(--red); } .vr-rep .vr-head > .ic{ color:#2E5FA3; }
+  .vr-title{ font-weight:800; font-size:17px; letter-spacing:.02em; } .vr-msg{ font-size:12.5px; margin-top:2px; }
+  .vr-days{ margin-top:10px; font-size:12.5px; } .vr-reason{ margin-top:4px; color:var(--ink-soft); }
+  .vr-grid{ margin-top:12px; border-top:1px solid var(--border); padding-top:8px; }
+  .vr-row{ display:flex; justify-content:space-between; gap:10px; font-size:12px; padding:4px 0; } .vr-row span{ color:var(--ink-soft); } .vr-row b{ text-align:end; word-break:break-word; }
+  .vr-foot{ margin-top:10px; font-size:11px; color:var(--ink-soft); }
+  .track-state-icon .ic{ width:34px; height:34px; color:var(--ink-soft); }
+  .form-alert-icon .ic{ width:34px; height:34px; color:var(--red); }
+  .confirm-location .ic{ vertical-align:-0.25em; }
+  /* small phones / big text: the item table keeps inside the screen */
+  @media (max-width: 380px){
+    th, td{ padding-left:4px !important; padding-right:4px !important; }
+    .qty-input{ width:46px !important; }
+    .case-size-hint{ font-size:9px !important; }
   }
 </style>
 </head>
@@ -567,6 +617,14 @@ function fetchWithTimeout(url, options, timeoutMs){
 // flat periodic re-fetch on this same call, since catalog data changes
 // rarely and simplicity matters more than bandwidth for a public form).
 async function fetchPublicCatalog(){
+  // ROUND 127 -- the new, cached catalog first (no party list in it); the old one if it is not there
+  if(apiMode !== 'old'){
+    try{
+      const r1 = await fetchWithTimeout(`${FORM_API}/formCatalog?_=${Date.now()}`, undefined, 12000);
+      if(r1.ok){ const j1 = await r1.json(); if(j1 && j1.data && Array.isArray(j1.data.catalogItems)){ apiMode = 'new'; return j1; } }
+    }catch(e){}
+    apiMode = 'old';
+  }
   const res = await fetchWithTimeout(`${PUBLIC_GET_CATALOG_URL}?secret=${encodeURIComponent(ORDEROPS_SECRET)}&_=${Date.now()}`);
   const json = await res.json();
   if(json.error) throw new Error(json.error);
@@ -598,6 +656,15 @@ async function submitPublicOrder(orderPayload){
 // mode is 'byId' (?orderId=...) or 'byPhone' (?phone=<10 digits>).
 async function fetchPublicTrackOrder(mode, param){
   const qs = mode==='byId' ? `orderId=${encodeURIComponent(param)}` : `phone=${encodeURIComponent(param)}`;
+  // ROUND 127 -- the new tracking (planned dispatch day, hold) first; the old one if it is not there
+  if(trackApi !== 'old'){
+    try{
+      const r1 = await fetchWithTimeout(`${FORM_API}/formTrack?mode=${mode}&${qs}&_=${Date.now()}`, undefined, 15000);
+      if(r1.ok){ const j1 = await r1.json(); if(j1 && j1.data) return j1; }
+      else if(r1.status === 429 || r1.status === 400){ const j2 = await r1.json().catch(()=>({})); throw Object.assign(new Error(j2.error || 'busy'), { keep:true }); }
+    }catch(e){ if(e && e.keep) throw e; }
+    trackApi = 'old';
+  }
   const res = await fetchWithTimeout(`${PUBLIC_TRACK_ORDER_URL}?secret=${encodeURIComponent(ORDEROPS_SECRET)}&mode=${mode}&${qs}&_=${Date.now()}`);
   const json = await res.json();
   if(json.error) throw new Error(json.error);
@@ -635,9 +702,9 @@ function showAlert(message){
   overlay.id = 'formAlertOverlay';
   overlay.innerHTML = `
     <div class="form-alert-box">
-      <div class="form-alert-icon">⚠️</div>
+      <div class="form-alert-icon">${ic('alert')}</div>
       <div class="form-alert-message">${esc(message)}</div>
-      <button type="button" class="form-alert-ok-btn" id="formAlertOkBtn">OK</button>
+      <button type="button" class="form-alert-ok-btn" id="formAlertOkBtn">${esc(t('OK'))}</button>
     </div>`;
   document.body.appendChild(overlay);
   const close = ()=>{ overlay.remove(); };
@@ -740,17 +807,17 @@ function renderCatalogLoadingScreen(){
   return `<div style="min-height:70vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;">
     <img src="${COMPANY_LOGO}" alt="${COMPANY_NAME}" style="width:64px;height:64px;border-radius:16px;object-fit:contain;background:#fff;border:1px solid var(--border);padding:6px;margin-bottom:18px;" />
     <div class="track-spinner" style="margin-bottom:16px;"></div>
-    <div style="font-weight:700;font-size:14px;">Loading order form…</div>
-    <div style="font-size:12px;color:var(--ink-soft);margin-top:4px;">Fetching the latest products from M A Products INDIA</div>
+    <div style="font-weight:700;font-size:14px;">${esc(t('Loading order form…'))}</div>
+    <div style="font-size:12px;color:var(--ink-soft);margin-top:4px;">${esc(t('Fetching the latest products from M A Products INDIA'))}</div>
   </div>`;
 }
 function renderCatalogFailedScreen(){
   return `<div style="min-height:70vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;">
     <img src="${COMPANY_LOGO}" alt="${COMPANY_NAME}" style="width:64px;height:64px;border-radius:16px;object-fit:contain;background:#fff;border:1px solid var(--border);padding:6px;margin-bottom:14px;" />
-    <div style="font-size:34px;margin-bottom:8px;">📡</div>
-    <div style="font-weight:700;font-size:15px;margin-bottom:6px;">Couldn't load the order form</div>
-    <div style="font-size:12.5px;color:var(--ink-soft);margin-bottom:20px;max-width:280px;">Please check your internet connection and try again.</div>
-    <button type="button" class="track-search-btn" id="retryCatalogBtn" style="padding:12px 28px;">↻ Retry</button>
+    <div class="track-state-icon" style="margin-bottom:8px;">${ic('wifi')}</div>
+    <div style="font-weight:700;font-size:15px;margin-bottom:6px;">${esc(t("Couldn't load the order form"))}</div>
+    <div style="font-size:12.5px;color:var(--ink-soft);margin-bottom:20px;max-width:280px;">${esc(t('Please check your internet connection and try again.'))}</div>
+    <button type="button" class="track-search-btn" id="retryCatalogBtn" style="padding:12px 28px;">${ic('refresh')} ${esc(t('Retry'))}</button>
   </div>`;
 }
 function bindCatalogFailedScreen(){
@@ -843,7 +910,7 @@ let custPhone = '';
 let custCity = '';
 let custAddress = '';
 let custGstin = '';
-let custDate = new Date().toISOString().slice(0,10);
+let custDate = localDateKey(Date.now()); // ROUND 127 -- was toISOString (UTC): showed yesterday until 5:30 am
 let formErrors = { custName:false, custPhone:false, custCity:false, custAddress:false };
 let expandedCats = new Set();
 // Name-match verification: typing a name similar to an existing party
@@ -862,15 +929,17 @@ let searchQuery = '';
 /* ---------- Order tracking (built into this page — no separate file) ---------- */
 const TRACK_EXPIRY_MS = 7 * 24 * 60 * 60 * 1000; // link stays valid 7 days after "Processed"
 const TRACK_STAGE_ORDER = ['pending','processing','ready','packed','processed'];
-const TRACK_STAGE_LABEL = { pending:'Received', processing:'Preparing', ready:'All Items are Ready', packed:'Packed', processed:'Dispatched' };
+const TRACK_STAGE_LABEL = { pending:'Received', processing:'Preparing', ready:'All Items are Ready', packed:'Packed', processed:'Dispatched', hold:'On hold', rejected:'Rejected' };
 const TRACK_STATUS_TEXT = {
-  pending:'⏳ Your order has been received and is waiting to be confirmed.',
-  processing:'🔧 Your order is being prepared.',
-  ready:'✅ All items for your order are ready.',
-  packed:'📦 Your order is packed and ready to dispatch.',
-  processed:'✅ Your order has been dispatched. Thank you!',
-  rejected:'✖ This order was not accepted. Please contact us for details.',
+  pending:'Your order has been received and is waiting to be confirmed.',
+  processing:'Your order is being prepared.',
+  ready:'All items for your order are ready.',
+  packed:'Your order is packed and ready to dispatch.',
+  processed:'Your order has been dispatched. Thank you!',
+  rejected:'This order was not accepted. Please contact us for details.',
+  hold:'Your order is on hold for now. We will update you soon — or call us.', // ROUND 127 (OMS "On hold")
 };
+const TRACK_STATUS_ICON = { pending:'hourglass', processing:'tools', ready:'checkc', packed:'box', processed:'truck', rejected:'xc', hold:'pause' };
 let pageMode = 'order'; // 'order' | 'track'
 let trackDirectId = null, trackDirectDay = null;
 let trackDirectState = 'idle'; // idle -> loading -> found|not_found|expired|error
@@ -884,6 +953,11 @@ let trackResults = null; // null = not searched, [] = no matches, array = matche
   const params = new URLSearchParams(location.search);
   const id = params.get('id'), d = params.get('d');
   if(id && d){ pageMode = 'track'; trackDirectId = id; trackDirectDay = d; }
+  // ROUND 127 -- the document check: /verify, ?verify=1, or a QR link ...?ref=..&code=..
+  else if(params.has('verify') || params.get('ref') || /\/verify\/?$/i.test(location.pathname)){
+    pageMode = 'verify';
+    setTimeout(()=>{ vf.ref = params.get('ref') || ''; vf.code = params.get('code') || ''; if(vf.ref && vf.code) runVerify(); else render(); }, 0);
+  }
 })();
 
 // Silent visitor logging — fires on EVERY page load (not on order submission),
@@ -954,6 +1028,7 @@ async function appendLogEntry(kind, entry){
 function openTrackMode(){ pageMode = 'track'; trackDirectId = null; trackDirectDay = null; trackResults = null; trackPhone = ''; render(); }
 function closeTrackMode(){
   pageMode = 'order';
+  vf = { ref:'', code:'', busy:false, res:null, err:'' };
   // Drop any ?id=&d= from the URL so a refresh doesn't re-trigger direct tracking.
   // Wrapped in try/catch: this can throw on file:// pages (no real origin) —
   // that must never block the render() below.
@@ -974,6 +1049,7 @@ function closeTrackMode(){
 // publicTrackOrder itself (see its own comment) -- the response's `order`
 // already has the freshest customer fields, nothing more to merge here.
 async function loadDirectTrackOrder(silent){
+  _lastTrackAt = Date.now(); // ROUND 127
   if(!silent){ trackDirectState = 'loading'; render(); }
   try{
     const { data } = await fetchPublicTrackOrder('byId', trackDirectId);
@@ -1000,7 +1076,8 @@ async function loadDirectTrackOrder(silent){
 // then scan every day-partition" approach.
 async function searchOrdersByPhone(silent){
   const phone = trackPhone.trim();
-  if(!/^\d{10}$/.test(phone)){ if(!silent) showAlert('Enter a valid 10-digit WhatsApp number.'); return; }
+  if(!/^\d{10}$/.test(phone)){ if(!silent) showAlert(t('Enter a valid 10-digit WhatsApp number.')); return; }
+  _lastTrackAt = Date.now(); // ROUND 127
   if(!silent){ trackSearching = true; render(); }
   try{
     const { data } = await fetchPublicTrackOrder('byPhone', phone);
@@ -1016,11 +1093,11 @@ function trackStageHtml(order){
   const status = order.status || 'pending';
   const isRejected = status === 'rejected';
   const stageIdx = TRACK_STAGE_ORDER.indexOf(status);
-  if(isRejected) return '';
+  if(isRejected || stageIdx < 0) return ''; // ROUND 127 -- "hold" (and anything unknown) has no place on this line
   const stages = TRACK_STAGE_ORDER.map((s,i)=>{
     const cls = i < stageIdx ? 'done' : i === stageIdx ? 'current' : '';
     const icon = (cls === 'done' || cls === 'current') ? '✓' : (i+1);
-    return `<div class="track-stage ${cls}"><div class="dot">${icon}</div><div class="lbl">${TRACK_STAGE_LABEL[s]}</div></div>`;
+    return `<div class="track-stage ${cls}"><div class="dot">${icon}</div><div class="lbl">${esc(t(TRACK_STAGE_LABEL[s]))}</div></div>`;
   }).join('');
   return `<div class="track-stage-row">${stages}</div>`;
 }
@@ -1058,24 +1135,24 @@ function trackOrderCardHtml(order){
       // drives the order's own Processing -> Ready transition.
       const isReady = (status==='ready' || status==='packed' || status==='processed') || (trackReadyStock[it.key]||0) >= 0;
       statusTag = isReady
-        ? `<span style="color:var(--green);font-weight:700;font-size:10.5px;"> ✅ Ready</span>`
-        : `<span style="color:var(--gold);font-weight:700;font-size:10.5px;"> 🔧 Under Packing</span>`;
+        ? `<span style="color:var(--green);font-weight:700;font-size:10.5px;"> ${ic('check')} ${esc(t('Ready'))}</span>`
+        : `<span style="color:var(--gold);font-weight:700;font-size:10.5px;"> ${ic('tools')} ${esc(t('Under Packing'))}</span>`;
     }
     return `<div class="track-item-row"><span>${esc(it.name)} <span style="color:var(--ink-soft);">${esc(it.size)}</span>${statusTag}</span>${qtyPart}</div>`;
   };
   const itemsHtml = activeItems.map(itemRow).join('');
   const cancelledHtml = cancelledItems.length ? `
     <div style="margin-top:8px;padding-top:8px;border-top:1px dashed var(--border);">
-      <div style="font-size:10px;color:var(--red);text-transform:uppercase;letter-spacing:0.03em;font-weight:700;margin-bottom:4px;">Cancelled items</div>
+      <div style="font-size:10px;color:var(--red);text-transform:uppercase;letter-spacing:0.03em;font-weight:700;margin-bottom:4px;">${esc(t('Cancelled items'))}</div>
       ${cancelledItems.map(it=>`<div class="track-item-row" style="opacity:0.6;text-decoration:line-through;"><span>${esc(it.name)} <span style="color:var(--ink-soft);">${esc(it.size)}</span></span><span class="q">${it.qty} pc</span></div>`).join('')}
     </div>` : '';
-  const dateStr = new Date(order.createdAt).toLocaleDateString(undefined,{day:'2-digit',month:'short',year:'numeric'});
+  const dateStr = fmtD(order.createdAt);
   const dispatchHtml = (status==='processed' && order.transportName) ? `
     <div style="background:var(--green-pale);border-radius:11px;padding:12px 14px;margin-bottom:12px;">
-      <div style="font-weight:700;font-size:13.5px;color:var(--green-dark);">🚚 ${esc(order.transportName)}</div>
-      ${order.dispatchedAt ? `<div style="font-size:11px;color:var(--ink-soft);margin-top:2px;">Booked ${new Date(order.dispatchedAt).toLocaleDateString(undefined,{day:'2-digit',month:'short',year:'numeric'})}</div>` : ''}
-      ${order.totalCases ? `<div style="font-size:11.5px;margin-top:4px;">Total no of Cases Booked - <b>${order.totalCases}</b></div>` : ''}
-      ${(order.lrNumber && order.photoType!=='stock') ? `<div style="font-size:11.5px;margin-top:4px;">LR Number - <b>${esc(order.lrNumber)}</b></div>` : ''}
+      <div style="font-weight:700;font-size:13.5px;color:var(--green-dark);">${ic('truck')} ${esc(order.transportName)}</div>
+      ${order.dispatchedAt ? `<div style="font-size:11px;color:var(--ink-soft);margin-top:2px;">${esc(t('Booked'))} ${esc(fmtD(order.dispatchedAt))}</div>` : ''}
+      ${order.totalCases ? `<div style="font-size:11.5px;margin-top:4px;">${esc(t('Total no of Cases Booked'))} - <b>${order.totalCases}</b></div>` : ''}
+      ${(order.lrNumber && order.photoType!=='stock') ? `<div style="font-size:11.5px;margin-top:4px;">${esc(t('LR Number'))} - <b>${esc(order.lrNumber)}</b></div>` : ''}
     </div>` : '';
   // Independent of the dispatch box above — LR can be uploaded while the
   // order is still Ready (before transport/dispatch info is even set), so
@@ -1085,24 +1162,26 @@ function trackOrderCardHtml(order){
   // (order.photoType was added in Round 13; older orders default to 'lr').
   const isStockPhoto = order.photoType === 'stock';
   const lrDownloadHtml = (order.lrPhotoUrl && order.lrUploadedAt && (Date.now()-order.lrUploadedAt)<30*24*60*60*1000) ? `
-    <button type="button" onclick="openLRViewDialog()" style="display:block;width:100%;text-align:center;margin-bottom:12px;background:var(--green-pale);border:1.5px solid var(--green-dark);color:var(--green-dark);font-weight:700;font-size:12.5px;padding:11px;border-radius:11px;cursor:pointer;font-family:'Inter',sans-serif;">${isStockPhoto ? '📦 View / Download Stock Photo' : '📄 View / Download LR'}</button>` : '';
+    <button type="button" onclick="openLRViewDialog()" style="display:block;width:100%;text-align:center;margin-bottom:12px;background:var(--green-pale);border:1.5px solid var(--green-dark);color:var(--green-dark);font-weight:700;font-size:12.5px;padding:11px;border-radius:11px;cursor:pointer;font-family:var(--f-body);">${isStockPhoto ? ic('box') + ' ' + esc(t('View / Download Stock Photo')) : ic('file') + ' ' + esc(t('View / Download LR'))}</button>` : '';
   return `
     <div class="track-order-card">
-      <div class="track-greeting">Hello, ${esc(order.customerName||'there')}! 👋</div>
-      <div class="track-order-num">${order.orderNumber ? 'Order #' + esc(order.orderNumber) : ''}</div>
+      <div class="track-greeting">${esc(t('Hello, {name}!', { name: order.customerName || t('there') }))}</div>
+      <div class="track-order-num">${order.orderNumber ? esc(t('Order')) + ' #' + esc(order.orderNumber) : ''}</div>
       <div class="track-party-details">
-        <div class="track-detail-row"><span>Date</span><span>${dateStr}</span></div>
-        <div class="track-detail-row"><span>Party Name</span><span>${esc(order.customerName)||'—'}</span></div>
-        <div class="track-detail-row"><span>Phone</span><span>${order.customerPhone?esc(order.customerPhone):'—'}</span></div>
+        <div class="track-detail-row"><span>${esc(t('Date'))}</span><span>${dateStr}</span></div>
+        <div class="track-detail-row"><span>${esc(t('Party Name'))}</span><span>${esc(order.customerName)||'—'}</span></div>
+        <div class="track-detail-row"><span>${esc(t('Phone'))}</span><span>${order.customerPhone?esc(order.customerPhone):'—'}</span></div>
         ${order.customerGstin ? `<div class="track-detail-row"><span>GSTIN</span><span>${esc(order.customerGstin)}</span></div>` : ''}
-        <div class="track-detail-row"><span>City</span><span>${order.customerCity?esc(order.customerCity):'—'}</span></div>
-        ${order.customerAddress ? `<div class="track-detail-row"><span>Address</span><span>${esc(order.customerAddress)}</span></div>` : ''}
+        <div class="track-detail-row"><span>${esc(t('City'))}</span><span>${order.customerCity?esc(order.customerCity):'—'}</span></div>
+        ${order.customerAddress ? `<div class="track-detail-row"><span>${esc(t('Address'))}</span><span>${esc(order.customerAddress)}</span></div>` : ''}
       </div>
       ${trackStageHtml(order)}
-      <div class="track-status-banner ${status}">${TRACK_STATUS_TEXT[status]||''}</div>
+      <div class="track-status-banner ${esc(status)}">${TRACK_STATUS_TEXT[status] ? ic(TRACK_STATUS_ICON[status] || 'help') + esc(t(TRACK_STATUS_TEXT[status])) : ''}</div>
+      ${plannedDispatchHtml(order)}
       ${lrDownloadHtml}
       ${dispatchHtml}
       <div class="track-items-list">${itemsHtml}${cancelledHtml}</div>
+      <button type="button" class="share-btn" style="margin:14px 0 0;" onclick="shareTrackLink(location.href)">${ic('share')} ${esc(t('Share this tracking page'))}</button>
     </div>`;
 }
 // order.lrPhotoUrl is Drive's "uc?export=download&id=..." link — built for
@@ -1136,10 +1215,10 @@ function openLRViewDialog(){
   overlay.innerHTML = `
     <div class="lr-view-box">
       <div class="lr-view-topbar">
-        <a href="${esc(order.lrPhotoUrl)}" target="_blank" rel="noopener" class="lr-download-btn">⬇ Download ${isStockPhoto ? 'Photo' : 'LR'}</a>
-        <button type="button" class="lr-view-close" id="lrViewCloseBtn">✕</button>
+        <a href="${esc(order.lrPhotoUrl)}" target="_blank" rel="noopener" class="lr-download-btn">${ic('download')} ${esc(t(isStockPhoto ? 'Download Photo' : 'Download LR'))}</a>
+        <button type="button" class="lr-view-close" id="lrViewCloseBtn" aria-label="${esc(t('Close'))}">${ic('x')}</button>
       </div>
-      ${(order.lrNumber && !isStockPhoto) ? `<div class="lr-view-number">LR Number: <b>${esc(order.lrNumber)}</b></div>` : ''}
+      ${(order.lrNumber && !isStockPhoto) ? `<div class="lr-view-number">${esc(t('LR Number'))}: <b>${esc(order.lrNumber)}</b></div>` : ''}
       <img src="${esc(lrEmbedUrl(order))}" class="lr-view-img" alt="${isStockPhoto ? 'Stock photo' : 'LR photo'}" id="lrViewImg" />
     </div>`;
   document.body.appendChild(overlay);
@@ -1153,7 +1232,7 @@ function openLRViewDialog(){
   imgEl.addEventListener('error', function(){
     const msg = document.createElement('div');
     msg.className = 'lr-view-number';
-    msg.textContent = 'Preview unavailable — use Download above.';
+    msg.textContent = t('Preview unavailable — use Download above.');
     imgEl.replaceWith(msg);
   }, { once: true });
 }
@@ -1170,9 +1249,11 @@ function trackOrderSummaryHtml(order){
     <div class="track-order-card" style="padding:14px 16px;">
       <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;">
         <div style="font-weight:700;font-size:14px;">${esc(order.customerName||'—')}</div>
-        <span class="track-status-banner ${status}" style="margin:0;padding:5px 10px;font-size:11px;white-space:nowrap;">${TRACK_STAGE_LABEL[status] || (status==='rejected'?'Rejected':status)}</span>
+        <span class="track-status-banner ${esc(status)}" style="margin:0;padding:5px 10px;font-size:11px;white-space:nowrap;">${esc(t(TRACK_STAGE_LABEL[status] || status))}</span>
       </div>
-      <div class="track-order-date" style="margin:4px 0 0;">${order.orderNumber ? '#'+esc(order.orderNumber)+' · ' : ''}${new Date(order.createdAt).toLocaleDateString(undefined,{day:'2-digit',month:'short',year:'numeric'})}</div>
+      <div class="track-order-date" style="margin:4px 0 0;">${order.orderNumber ? '#'+esc(order.orderNumber)+' · ' : ''}${esc(fmtD(order.createdAt))}</div>
+      ${status === 'processed' && (order.dispatchedAt || order.processedAt) ? `<div class="sum-extra">${ic('truck')} ${esc(t('Dispatched'))} ${esc(fmtD(order.dispatchedAt || order.processedAt))}${order.transportName ? ' · ' + esc(order.transportName) : ''}</div>` : ''}
+      ${plannedDispatchHtml(order, true)}
     </div>`;
 }
 
@@ -1191,42 +1272,43 @@ function renderTrackMode(){
     if(trackDirectState === 'idle') loadDirectTrackOrder();
     let body;
     if(trackDirectState === 'loading'){
-      body = `<div class="track-state-card"><div class="track-spinner"></div><div class="track-state-title">Looking up your order…</div></div>`;
+      body = `<div class="track-state-card"><div class="track-spinner"></div><div class="track-state-title">${esc(t('Looking up your order…'))}</div></div>`;
     } else if(trackDirectState === 'found'){
       body = trackOrderCardHtml(trackDirectOrder);
     } else if(trackDirectState === 'not_found'){
-      body = `<div class="track-state-card"><div class="track-state-icon">🔍</div><div class="track-state-title">Order not found</div><div class="track-state-desc">We couldn't find an order matching this link.</div></div>`;
+      body = `<div class="track-state-card"><div class="track-state-icon">${ic('search')}</div><div class="track-state-title">${esc(t('Order not found'))}</div><div class="track-state-desc">${esc(t("We couldn't find an order matching this link."))}</div></div>`;
     } else if(trackDirectState === 'expired'){
-      body = `<div class="track-state-card"><div class="track-state-icon">⌛</div><div class="track-state-title">This tracking link has expired</div><div class="track-state-desc">Tracking links stay active for 7 days after dispatch. Please contact M A Products INDIA directly if you need help.</div></div>`;
+      body = `<div class="track-state-card"><div class="track-state-icon">${ic('hourglass')}</div><div class="track-state-title">${esc(t('This tracking link has expired'))}</div><div class="track-state-desc">${esc(t('Tracking links stay active for 7 days after dispatch. Please contact M A Products INDIA directly if you need help.'))}</div></div>`;
     } else {
-      body = `<div class="track-state-card"><div class="track-state-icon">⚠️</div><div class="track-state-title">Something went wrong</div><div class="track-state-desc">Could not load your order right now. Please try again.</div></div>`;
+      body = `<div class="track-state-card"><div class="track-state-icon">${ic('alert')}</div><div class="track-state-title">${esc(t('Something went wrong'))}</div><div class="track-state-desc">${esc(t('Could not load your order right now. Please try again.'))}</div></div>`;
     }
-    app.innerHTML = `${trackCompanyHeaderHtml()}<button type="button" class="track-back-btn" onclick="closeTrackMode()">‹ Back to order form</button>${body}<div class="privacy-note" style="margin-bottom:24px;">For order tracking, delivery coordination and fraud/spam prevention, this page records basic visit information (approximate location, IP address, device/browser type) when it loads. This information is used only by M.A. Products (India) and is never sold or shared with third parties.</div>`;
+    app.innerHTML = `${langSwitchHtml()}${trackCompanyHeaderHtml()}<button type="button" class="track-back-btn" onclick="closeTrackMode()">${ic('back')} ${esc(t('Back to order form'))}</button>${body}<div class="privacy-note" style="margin-bottom:24px;">${esc(t(PRIVACY_TEXT))}</div>`;
     return;
   }
   let resultsHtml = '';
   if(trackSearching){
-    resultsHtml = `<div class="track-state-card" style="margin-top:14px;"><div class="track-spinner"></div><div class="track-state-title">Searching…</div></div>`;
+    resultsHtml = `<div class="track-state-card" style="margin-top:14px;"><div class="track-spinner"></div><div class="track-state-title">${esc(t('Searching…'))}</div></div>`;
   } else if(trackResults === 'error'){
-    resultsHtml = `<div class="track-state-card" style="margin-top:14px;"><div class="track-state-icon">⚠️</div><div class="track-state-title">Something went wrong</div><div class="track-state-desc">Please try again in a moment.</div></div>`;
+    resultsHtml = `<div class="track-state-card" style="margin-top:14px;"><div class="track-state-icon">${ic('alert')}</div><div class="track-state-title">${esc(t('Something went wrong'))}</div><div class="track-state-desc">${esc(t('Please try again in a moment.'))}</div></div>`;
   } else if(Array.isArray(trackResults)){
     resultsHtml = trackResults.length === 0
-      ? `<div class="track-state-card" style="margin-top:14px;"><div class="track-state-icon">🔍</div><div class="track-state-title">No orders found</div><div class="track-state-desc">No orders match that WhatsApp number.</div></div>`
+      ? `<div class="track-state-card" style="margin-top:14px;"><div class="track-state-icon">${ic('search')}</div><div class="track-state-title">${esc(t('No orders found'))}</div><div class="track-state-desc">${esc(t('No orders match that WhatsApp number.'))}</div></div>`
       : `<div style="margin-top:14px;">${trackResults.map(trackOrderSummaryHtml).join('')}</div>`;
   }
   app.innerHTML = `
+    ${langSwitchHtml()}
     ${trackCompanyHeaderHtml()}
-    <button type="button" class="track-back-btn" onclick="closeTrackMode()">‹ Back to order form</button>
+    <button type="button" class="track-back-btn" onclick="closeTrackMode()">${ic('back')} ${esc(t('Back to order form'))}</button>
     <div class="track-search-card">
-      <h2>Track your order</h2>
-      <div class="sub">Enter the WhatsApp number you used to place the order.</div>
+      <h2>${esc(t('Track your order'))}</h2>
+      <div class="sub">${esc(t('Enter the WhatsApp number you used to place the order.'))}</div>
       <div class="track-phone-row">
-        <input type="tel" inputmode="numeric" maxlength="10" placeholder="10-digit WhatsApp number" value="${esc(trackPhone)}" oninput="trackPhone=this.value" onkeydown="if(event.key==='Enter') searchOrdersByPhone()">
-        <button type="button" class="track-search-btn" ${trackSearching?'disabled':''} onclick="searchOrdersByPhone()">Search</button>
+        <input type="tel" inputmode="numeric" maxlength="10" placeholder="${esc(t('10-digit WhatsApp number'))}" value="${esc(trackPhone)}" oninput="trackPhone=this.value" onkeydown="if(event.key==='Enter') searchOrdersByPhone()">
+        <button type="button" class="track-search-btn" ${trackSearching?'disabled':''} onclick="searchOrdersByPhone()">${esc(t('Search'))}</button>
       </div>
     </div>
     ${resultsHtml}
-    <div class="privacy-note" style="margin-bottom:24px;">For order tracking, delivery coordination and fraud/spam prevention, this page records basic visit information (approximate location, IP address, device/browser type) when it loads. This information is used only by M.A. Products (India) and is never sold or shared with third parties.</div>
+    <div class="privacy-note" style="margin-bottom:24px;">${esc(t(PRIVACY_TEXT))}</div>
   `;
 }
 
@@ -1273,7 +1355,7 @@ function getOrderStats(){
   return { lineCount, totalPieces };
 }
 
-const FORM_BUILD = "2026-09-08-firestore-round14"; // BUGFIX (2026-09-08), live user report: "Order form ke Logs Nhi arhe h. kisne apni link se Order khol k chk kia 7 din tk ka data rkhna tha." -- the admin-only "Order Form Logs" button on order-ops-firestore.html's Orders tab always showed 0/empty because this file's silent visitor/tracking-view logging (runVisitorLogging/appendLogEntry) still called the OLD, effectively-dead Apps Script backend, which nothing was reading from anymore. Now goes through a new publicLogVisit Cloud Function (Admin-SDK write, since the visitor here is anonymous and firestore.rules only allows signedIn() writes to siteVisitLogs/trackingViewLogs) -- new PUBLIC_LOG_VISIT_URL placeholder constant, same pattern as PUBLIC_VERIFY_CUSTOMER_URL, needs the real Trigger URL pasted in after deploying. The now-fully-dead orderOpsFetchAll/orderOpsAppend helpers and the Apps Script base-URL constant they used have been removed. Also added a new cleanupOldVisitLogs scheduled Cloud Function (7-day retention, mirroring cleanupOldExpenses) so these two collections don't grow unboundedly now that something actually writes to them -- genuinely satisfies "7 din tk ka data rkhna tha" server-side, not just in the UI's read filter. See functions/index.js's publicLogVisit/cleanupOldVisitLogs header comments and ORDER_OPS_FIRESTORE_REWRITE_STATUS.md for the full writeup + deploy steps. CRASH/REGRESSION/STRESS SWEEP (2026-09-02), user request: "ab zra Iska End to end Regression, Stress and Site Crash Ki Full testing krdo. only order form and order ops ki. koi Bug aye to hand to hand fix kr dena." -- full offline-mocked Playwright regression+stress+crash pass (every fix below interactively re-verified end-to-end in a real headless Chromium session against this actual, unmodified file, zero uncaught page errors across all scenarios). 7 fixes: (1) the order table never showed WHICH item a row was for, only its size -- easy to place a wrong-item order when several items share a size -- added an Item name column/cell before Size. (2) the item-search box rendered its own typed value back into the page unescaped (self-XSS via a crafted query string / shared-device typing) -- now esc()-ed, plus a maxlength=120 sanity cap. (3) a malformed/missing-field catalog item (a bad Firestore doc, or a genuinely empty catalog) could crash normalizeSize()/preprocessCatalog() and take the whole form down -- normalizeSize now coerces null/undefined to '' instead of calling .toLowerCase() on it, and the sort comparators String()-coerce cat/name first. (4) an empty catalog (e.g. a transient load hiccup) rendered a silently blank product area with no way forward -- added a "No products available right now -- Retry" state (retryEmptyCatalog()) instead of a dead screen. (5) if the browser's location permission prompt was denied, dismissed, or simply never resolved, the "getting your location..." submit-blocking state could hang forever with no way to actually place the order -- added a 15s timeout (LOCATION_REQUEST_TIMEOUT_MS) that falls through to the existing error state, and a "Continue without location" skip button is now also offered during the pending state itself, not just after a failure. (6) the tracking-page phone number input rendered its own value back unescaped (self-XSS, same class of bug as #2) -- now esc()-ed. (7) server-side: buildOrderDocFromPayload/validatePublicOrderPayload (functions/lib/adminPublic.js) had no upper bound on item quantity or item count -- a garbage/abusive payload (e.g. qty:99999999999 or a 50,000-item array) could reach Firestore and blow up downstream stock math/report rendering -- added MAX_ORDER_ITEM_QTY (100,000) and MAX_ORDER_ITEMS (500) caps, rejected with a clear error before the order is ever created; needs the Cloud Functions to be redeployed (functions/lib/adminPublic.js changed) for this cap to take effect in production. Full regression test suite (34 files) green. ROUND 13.1 (2026-09-01), user question "ye chiz wha b to update hogi na jaha order track hota hai" -- this tracking page was NOT actually aware of order-ops-firestore.html's new LR/Stock photo choice (Round 13): it always showed "LR" wording (View/Download LR, LR Number, alt="LR photo") no matter which type staff picked when uploading. trackOrderCardHtml/openLRViewDialog now read order.photoType and show "📦 Stock Photo" wording (and hide the LR Number line) when it's a stock photo, matching the staff app's own order-list badge. ROUND 10 (2026-08-31) security fix pass: publicGetCatalog no longer sends every customer's full phone/address/GSTIN to the browser before the "confirm it's you" check -- that check now genuinely happens server-side (new publicVerifyCustomer Cloud Function; see functions/index.js and this file's PUBLIC_VERIFY_CUSTOMER_URL). Also fixed: customer-entered fields (name/phone/city/address/gstin/date) are now esc()-ed before going into innerHTML (self-XSS); a genuinely failed order submission now shows a real "Order not submitted, try again" screen with the form intact, instead of always claiming "✅ Order submitted!"; a double-submit guard on the final Submit button. (2026-08-28: promoted to production -- talks to the deployed Cloud Functions (publicGetCatalog/publicSubmitOrder/publicTrackOrder) instead of the old Apps Script backend. Only silent visitor/tracking-view LOGGING still calls the old Apps Script backend -- see the top-of-file comment block; pure analytics, no effect on order correctness.)
+const FORM_BUILD = "2026-12-08-round127"; // ROUND 127 (2026-12-08): new lighter endpoints (fallback to the old ones), refresh only on screen, On hold + planned dispatch day on tracking, Hindi/Urdu, icons, Fill my last order, WhatsApp share, public document check (/verify), local date fix. // was "2026-09-08-firestore-round14": // BUGFIX (2026-09-08), live user report: "Order form ke Logs Nhi arhe h. kisne apni link se Order khol k chk kia 7 din tk ka data rkhna tha." -- the admin-only "Order Form Logs" button on order-ops-firestore.html's Orders tab always showed 0/empty because this file's silent visitor/tracking-view logging (runVisitorLogging/appendLogEntry) still called the OLD, effectively-dead Apps Script backend, which nothing was reading from anymore. Now goes through a new publicLogVisit Cloud Function (Admin-SDK write, since the visitor here is anonymous and firestore.rules only allows signedIn() writes to siteVisitLogs/trackingViewLogs) -- new PUBLIC_LOG_VISIT_URL placeholder constant, same pattern as PUBLIC_VERIFY_CUSTOMER_URL, needs the real Trigger URL pasted in after deploying. The now-fully-dead orderOpsFetchAll/orderOpsAppend helpers and the Apps Script base-URL constant they used have been removed. Also added a new cleanupOldVisitLogs scheduled Cloud Function (7-day retention, mirroring cleanupOldExpenses) so these two collections don't grow unboundedly now that something actually writes to them -- genuinely satisfies "7 din tk ka data rkhna tha" server-side, not just in the UI's read filter. See functions/index.js's publicLogVisit/cleanupOldVisitLogs header comments and ORDER_OPS_FIRESTORE_REWRITE_STATUS.md for the full writeup + deploy steps. CRASH/REGRESSION/STRESS SWEEP (2026-09-02), user request: "ab zra Iska End to end Regression, Stress and Site Crash Ki Full testing krdo. only order form and order ops ki. koi Bug aye to hand to hand fix kr dena." -- full offline-mocked Playwright regression+stress+crash pass (every fix below interactively re-verified end-to-end in a real headless Chromium session against this actual, unmodified file, zero uncaught page errors across all scenarios). 7 fixes: (1) the order table never showed WHICH item a row was for, only its size -- easy to place a wrong-item order when several items share a size -- added an Item name column/cell before Size. (2) the item-search box rendered its own typed value back into the page unescaped (self-XSS via a crafted query string / shared-device typing) -- now esc()-ed, plus a maxlength=120 sanity cap. (3) a malformed/missing-field catalog item (a bad Firestore doc, or a genuinely empty catalog) could crash normalizeSize()/preprocessCatalog() and take the whole form down -- normalizeSize now coerces null/undefined to '' instead of calling .toLowerCase() on it, and the sort comparators String()-coerce cat/name first. (4) an empty catalog (e.g. a transient load hiccup) rendered a silently blank product area with no way forward -- added a "No products available right now -- Retry" state (retryEmptyCatalog()) instead of a dead screen. (5) if the browser's location permission prompt was denied, dismissed, or simply never resolved, the "getting your location..." submit-blocking state could hang forever with no way to actually place the order -- added a 15s timeout (LOCATION_REQUEST_TIMEOUT_MS) that falls through to the existing error state, and a "Continue without location" skip button is now also offered during the pending state itself, not just after a failure. (6) the tracking-page phone number input rendered its own value back unescaped (self-XSS, same class of bug as #2) -- now esc()-ed. (7) server-side: buildOrderDocFromPayload/validatePublicOrderPayload (functions/lib/adminPublic.js) had no upper bound on item quantity or item count -- a garbage/abusive payload (e.g. qty:99999999999 or a 50,000-item array) could reach Firestore and blow up downstream stock math/report rendering -- added MAX_ORDER_ITEM_QTY (100,000) and MAX_ORDER_ITEMS (500) caps, rejected with a clear error before the order is ever created; needs the Cloud Functions to be redeployed (functions/lib/adminPublic.js changed) for this cap to take effect in production. Full regression test suite (34 files) green. ROUND 13.1 (2026-09-01), user question "ye chiz wha b to update hogi na jaha order track hota hai" -- this tracking page was NOT actually aware of order-ops-firestore.html's new LR/Stock photo choice (Round 13): it always showed "LR" wording (View/Download LR, LR Number, alt="LR photo") no matter which type staff picked when uploading. trackOrderCardHtml/openLRViewDialog now read order.photoType and show "📦 Stock Photo" wording (and hide the LR Number line) when it's a stock photo, matching the staff app's own order-list badge. ROUND 10 (2026-08-31) security fix pass: publicGetCatalog no longer sends every customer's full phone/address/GSTIN to the browser before the "confirm it's you" check -- that check now genuinely happens server-side (new publicVerifyCustomer Cloud Function; see functions/index.js and this file's PUBLIC_VERIFY_CUSTOMER_URL). Also fixed: customer-entered fields (name/phone/city/address/gstin/date) are now esc()-ed before going into innerHTML (self-XSS); a genuinely failed order submission now shows a real "Order not submitted, try again" screen with the form intact, instead of always claiming "✅ Order submitted!"; a double-submit guard on the final Submit button. (2026-08-28: promoted to production -- talks to the deployed Cloud Functions (publicGetCatalog/publicSubmitOrder/publicTrackOrder) instead of the old Apps Script backend. Only silent visitor/tracking-view LOGGING still calls the old Apps Script backend -- see the top-of-file comment block; pure analytics, no effect on order correctness.)
 // Per-item order cap (2026-08-21): a single line item can't exceed 50
 // cases worth of pieces (qty loose-pieces + cases*caseSize combined, not
 // 50 cases on top of separately-unlimited loose pieces). Items with no
@@ -1289,10 +1371,633 @@ const COMPANY_NAME = "M A Products INDIA";
 const COMPANY_ADDRESS = "1310A, Near Chaman Wada, Tilak Bazar, Delhi-110006";
 const COMPANY_GSTIN = "07EHRPK1709L2ZU";
 const waIcon = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.04 20.15C10.56 20.15 9.11 19.75 7.85 19L7.55 18.82L4.43 19.64L5.27 16.6L5.07 16.29C4.24 15 3.8 13.47 3.8 11.91C3.8 7.37 7.5 3.67 12.05 3.67C14.25 3.67 16.32 4.53 17.87 6.09C19.42 7.65 20.28 9.71 20.28 11.92C20.27 16.46 16.57 20.15 12.04 20.15ZM16.56 13.99C16.32 13.87 15.14 13.29 14.92 13.21C14.7 13.13 14.54 13.09 14.38 13.33C14.22 13.57 13.76 14.11 13.62 14.27C13.48 14.43 13.34 14.45 13.1 14.33C12.86 14.21 12.08 13.95 11.16 13.13C10.44 12.49 9.96 11.7 9.82 11.46C9.68 11.22 9.8 11.09 9.92 10.97C10.03 10.86 10.16 10.68 10.28 10.54C10.4 10.4 10.44 10.3 10.52 10.14C10.6 9.98 10.56 9.84 10.5 9.72C10.44 9.6 9.96 8.42 9.76 7.94C9.56 7.47 9.36 7.53 9.21 7.53C9.07 7.52 8.91 7.52 8.75 7.52C8.59 7.52 8.33 7.58 8.11 7.82C7.89 8.06 7.27 8.64 7.27 9.82C7.27 11 8.13 12.14 8.25 12.3C8.37 12.46 9.95 14.91 12.38 15.95C12.96 16.2 13.41 16.35 13.76 16.46C14.34 16.65 14.87 16.62 15.29 16.56C15.76 16.49 16.72 15.98 16.92 15.42C17.12 14.86 17.12 14.38 17.06 14.28C17 14.18 16.8 14.11 16.56 13.99Z" fill="white"/></svg>`;
+const PRIVACY_TEXT = "For order tracking, delivery coordination and fraud/spam prevention, this page records basic visit information (approximate location, IP address, device/browser type) when it loads. This information is used only by M A Products INDIA and is never sold or shared with third parties.";
+// ROUND 127 -- Hindi / Urdu. Keys are the English text; anything missing simply shows in English.
+const I18N = { hi: {
+"10-digit WhatsApp number": "10 अंकों का WhatsApp नंबर",
+"Address": "पता",
+"Back to order form": "ऑर्डर फ़ॉर्म पर वापस",
+"Booked": "बुक हुआ",
+"Cancelled items": "रद्द किए गए आइटम",
+"Case": "केस",
+"case": "केस",
+"cases": "केस",
+"Check": "जाँचें",
+"Check everything below, then submit to the company.": "नीचे सब कुछ देख लें, फिर कंपनी को भेजें।",
+"Checked": "जाँचा गया",
+"Checking…": "जाँच हो रही है…",
+"City": "शहर",
+"City is required": "शहर ज़रूरी है",
+"Clear": "हटाएँ",
+"Close": "बंद करें",
+"Confirm it's you": "पुष्टि करें कि यह आप हैं",
+"Continue without location": "लोकेशन के बिना आगे बढ़ें",
+"Copied": "कॉपी हो गया",
+"Copy this tracking link:": "यह ट्रैकिंग लिंक कॉपी करें:",
+"Copy tracking link": "ट्रैकिंग लिंक कॉपी करें",
+"Could not check right now. Please try again.": "अभी जाँच नहीं हो पाई। कृपया फिर कोशिश करें।",
+"Could not load your order right now. Please try again.": "अभी आपका ऑर्डर नहीं खुल पाया। कृपया फिर कोशिश करें।",
+"Couldn't check that right now — check your connection and try again.": "अभी जाँच नहीं हो पाई — इंटरनेट देखें और फिर कोशिश करें।",
+"Couldn't get your location.": "आपकी लोकेशन नहीं मिल पाई।",
+"Couldn't load the order form": "ऑर्डर फ़ॉर्म नहीं खुल पाया",
+"Couldn't load your last order right now.": "अभी आपका पिछला ऑर्डर नहीं मिल पाया।",
+"Customer / Party": "ग्राहक / पार्टी",
+"Customer Address": "ग्राहक का पता",
+"Customer Address (optional)": "ग्राहक का पता (ज़रूरी नहीं)",
+"Customer name": "ग्राहक का नाम",
+"Date": "तारीख",
+"Dispatched": "भेज दिया गया",
+"Done": "हो गया",
+"Enter a valid 10-digit WhatsApp number.": "सही 10 अंकों का WhatsApp नंबर डालें।",
+"Enter a valid 10-digit number": "सही 10 अंकों का नंबर डालें",
+"WhatsApp number is required": "WhatsApp नंबर ज़रूरी है",
+"Enter details as a new customer": "नए ग्राहक के रूप में जानकारी भरें",
+"Enter the WhatsApp number you used to place the order.": "वह WhatsApp नंबर डालें जिससे ऑर्डर दिया था।",
+"Enter the last 4 digits of the WhatsApp number on file for \"{name}\".": "\"{name}\" के रिकॉर्ड वाले WhatsApp नंबर के आखिरी 4 अंक डालें।",
+"Every check is recorded (time and an anonymous device mark) to stop misuse.": "गलत इस्तेमाल रोकने के लिए हर जाँच दर्ज होती है (समय और एक गुमनाम डिवाइस निशान)।",
+"Fetching the latest products from M A Products INDIA": "M A Products INDIA से नए प्रोडक्ट लाए जा रहे हैं",
+"Fill my last order": "मेरा पिछला ऑर्डर भर दें",
+"Filled {n} items from your order of {date}. Change anything you need.": "{date} के आपके ऑर्डर से {n} आइटम भर दिए। जो बदलना हो बदल लें।",
+"GSTIN (optional)": "GSTIN (ज़रूरी नहीं)",
+"Getting your location…": "आपकी लोकेशन ली जा रही है…",
+"Hello, {name}!": "नमस्ते, {name}!",
+"Item": "आइटम",
+"Items ordered": "ऑर्डर किए आइटम",
+"LR Number": "LR नंबर",
+"Loading order form…": "ऑर्डर फ़ॉर्म खुल रहा है…",
+"Loading…": "लोड हो रहा है…",
+"Location confirmed": "लोकेशन मिल गई",
+"Looking up your order…": "आपका ऑर्डर ढूँढा जा रहा है…",
+"MRP": "MRP",
+"New document": "नया दस्तावेज़",
+"No WhatsApp number is on file for \"{name}\" — can't verify this match.": "\"{name}\" का कोई WhatsApp नंबर रिकॉर्ड में नहीं है — पुष्टि नहीं हो सकती।",
+"No earlier order found for this party.": "इस पार्टी का कोई पिछला ऑर्डर नहीं मिला।",
+"No orders found": "कोई ऑर्डर नहीं मिला",
+"No orders match that WhatsApp number.": "इस WhatsApp नंबर से कोई ऑर्डर नहीं मिला।",
+"No products available right now": "अभी कोई प्रोडक्ट उपलब्ध नहीं है",
+"Not me": "मैं नहीं हूँ",
+"Not you?": "आप नहीं हैं?",
+"OK": "ठीक है",
+"ORDER FORM": "ऑर्डर फ़ॉर्म",
+"Online checking is off right now": "ऑनलाइन जाँच अभी बंद है",
+"Order": "ऑर्डर",
+"Order not found": "ऑर्डर नहीं मिला",
+"Order not submitted": "ऑर्डर नहीं गया",
+"Order submitted!": "ऑर्डर भेज दिया गया!",
+"Party Name": "पार्टी का नाम",
+"Party name is required": "पार्टी का नाम ज़रूरी है",
+"Pcs": "पीस",
+"pcs": "पीस",
+"Phone": "फ़ोन",
+"Planned dispatch": "डिस्पैच की तय तारीख",
+"Please allow location access, or choose \"Continue without location\".": "लोकेशन की अनुमति दें, या \"लोकेशन के बिना आगे बढ़ें\" चुनें।",
+"Please call the office to confirm this document.": "इस दस्तावेज़ की पुष्टि के लिए ऑफ़िस में फ़ोन करें।",
+"Please check back shortly, or retry below.": "थोड़ी देर बाद देखें, या नीचे फिर कोशिश करें।",
+"Please check your internet connection and try again.": "इंटरनेट देखें और फिर कोशिश करें।",
+"Please try again in a moment.": "थोड़ी देर में फिर कोशिश करें।",
+"Preview unavailable — use Download above.": "झलक नहीं दिख रही — ऊपर Download दबाएँ।",
+"Ready": "तैयार",
+"Reason": "वजह",
+"Ref No.": "Ref No.",
+"Reset order": "ऑर्डर खाली करें",
+"Retry": "फिर कोशिश करें",
+"Review your order": "अपना ऑर्डर देख लें",
+"Revoked on": "रद्द होने की तारीख",
+"Search": "खोजें",
+"Search an item (e.g. Castor 100ml)…": "आइटम खोजें (जैसे Castor 100ml)…",
+"Searching…": "खोज जारी है…",
+"Share it instead?": "लोकेशन भेजें?",
+"Share the tracking link on WhatsApp": "ट्रैकिंग लिंक WhatsApp पर भेजें",
+"Share this tracking page": "यह ट्रैकिंग पेज भेजें",
+"Size": "साइज़",
+"Something went wrong": "कुछ गड़बड़ हो गई",
+"Something went wrong sending your order to the company (maybe a network issue).": "ऑर्डर कंपनी तक भेजने में दिक्कत आई (शायद इंटरनेट की वजह से)।",
+"Submit Order": "ऑर्डर भेजें",
+"Submit order to company": "कंपनी को ऑर्डर भेजें",
+"Submitting without location.": "लोकेशन के बिना भेजा जा रहा है।",
+"Submitting…": "भेजा जा रहा है…",
+"This tracking link has expired": "यह ट्रैकिंग लिंक पुराना हो गया है",
+"Today": "आज",
+"Tomorrow": "कल",
+"Too many checks from this phone — please wait a minute and try again.": "इस फ़ोन से बहुत ज़्यादा जाँच हुई — एक मिनट रुककर फिर कोशिश करें।",
+"Total Pcs": "कुल पीस",
+"Total Pieces": "कुल पीस",
+"Total no of Cases Booked": "कुल बुक हुए केस",
+"Track Order": "ऑर्डर ट्रैक करें",
+"Track my order with M A Products INDIA:": "M A Products INDIA पर मेरा ऑर्डर देखें:",
+"Track your order": "अपना ऑर्डर ट्रैक करें",
+"Tracking links stay active for 7 days after dispatch. Please contact M A Products INDIA directly if you need help.": "ट्रैकिंग लिंक डिस्पैच के 7 दिन बाद तक चलता है। मदद के लिए सीधे M A Products INDIA से संपर्क करें।",
+"Try again": "फिर कोशिश करें",
+"Type the Ref No. and the code printed on the letter or certificate. Or scan its QR code with your phone camera — it opens this page and checks by itself.": "पत्र या सर्टिफ़िकेट पर छपा Ref No. और कोड लिखें। या फ़ोन के कैमरे से उसका QR कोड स्कैन करें — यही पेज खुलकर खुद जाँच कर देगा।",
+"Under Packing": "पैकिंग में",
+"Valid for {n} more days": "{n} दिन और मान्य",
+"Valid from": "मान्य होगा",
+"Validity ended on": "मियाद खत्म हुई",
+"Verification Code": "जाँच कोड",
+"Verified": "पुष्टि हो गई",
+"Verify": "पुष्टि करें",
+"Verify a document": "दस्तावेज़ जाँचें",
+"View / Download LR": "LR देखें / डाउनलोड करें",
+"View / Download Stock Photo": "स्टॉक फ़ोटो देखें / डाउनलोड करें",
+"Download LR": "LR डाउनलोड करें",
+"Download Photo": "फ़ोटो डाउनलोड करें",
+"We couldn't find an order matching this link.": "इस लिंक से कोई ऑर्डर नहीं मिला।",
+"We couldn't generate a tracking link right now, but your order was still submitted.": "अभी ट्रैकिंग लिंक नहीं बन पाया, पर आपका ऑर्डर भेज दिया गया है।",
+"We opened WhatsApp with your order details as a backup — please make sure that message actually sends.": "बैकअप के लिए WhatsApp में आपका ऑर्डर खोल दिया है — देख लें कि वह मैसेज सच में चला जाए।",
+"Your order details are still here, so you can fix the problem above and try again.": "आपका ऑर्डर यहीं भरा हुआ है — ऊपर की दिक्कत ठीक करके फिर भेजें।",
+"Your order details are still here, so you can try again.": "आपका ऑर्डर यहीं भरा हुआ है, फिर कोशिश कर सकते हैं।",
+"We've received your order. WhatsApp should have opened with the details too.": "हमें आपका ऑर्डर मिल गया है। WhatsApp भी ऑर्डर के साथ खुल गया होगा।",
+"WhatsApp Number": "WhatsApp नंबर",
+"You'll review your order before it's sent.": "भेजने से पहले आप अपना ऑर्डर देख पाएँगे।",
+"e.g. Jaipur": "जैसे जयपुर",
+"items": "आइटम",
+"max": "अधिकतम",
+"there": "जी",
+"{n} item(s) from that order are not in the list any more.": "उस ऑर्डर के {n} आइटम अब सूची में नहीं हैं।",
+"‹ Edit order": "‹ ऑर्डर बदलें",
+"Received": "मिला",
+"Preparing": "तैयारी",
+"All Items are Ready": "सब तैयार",
+"Packed": "पैक",
+"On hold": "रुका हुआ",
+"Rejected": "अस्वीकार",
+"Your order has been received and is waiting to be confirmed.": "आपका ऑर्डर मिल गया है, पुष्टि का इंतज़ार है।",
+"Your order is being prepared.": "आपका ऑर्डर तैयार हो रहा है।",
+"All items for your order are ready.": "आपके ऑर्डर के सारे आइटम तैयार हैं।",
+"Your order is packed and ready to dispatch.": "आपका ऑर्डर पैक है और भेजने के लिए तैयार है।",
+"Your order has been dispatched. Thank you!": "आपका ऑर्डर भेज दिया गया है। धन्यवाद!",
+"This order was not accepted. Please contact us for details.": "यह ऑर्डर स्वीकार नहीं हुआ। जानकारी के लिए हमसे संपर्क करें।",
+"Your order is on hold for now. We will update you soon — or call us.": "आपका ऑर्डर अभी रुका हुआ है। हम जल्द बताएँगे — या हमें फ़ोन करें।",
+"GENUINE": "असली",
+"EXPIRED": "मियाद खत्म",
+"NOT YET ACTIVE": "अभी लागू नहीं",
+"REVOKED": "रद्द",
+"CORRECTED / REPLACED": "सुधारा / बदला गया",
+"CODE DOES NOT MATCH": "कोड मेल नहीं खाता",
+"NOT FOUND": "नहीं मिला",
+"CHECK THE ENTRY": "जानकारी जाँचें",
+"This document was issued by M A Products INDIA.": "यह दस्तावेज़ M A Products INDIA ने जारी किया है।",
+"This is a genuine document, but its validity has ended.": "यह असली दस्तावेज़ है, पर इसकी मियाद खत्म हो चुकी है।",
+"This is a genuine document, but it is not valid yet.": "यह असली दस्तावेज़ है, पर अभी लागू नहीं हुआ।",
+"This document is no longer valid.": "यह दस्तावेज़ अब मान्य नहीं है।",
+"This document was corrected. A new document replaces it.": "यह दस्तावेज़ सुधारा गया है। इसकी जगह नया दस्तावेज़ है।",
+"The code does not match. The document may be FAKE or altered. Please contact the office.": "कोड मेल नहीं खाता। दस्तावेज़ नकली या बदला हुआ हो सकता है। ऑफ़िस से संपर्क करें।",
+"This Ref No. is not in our register. The document may be FAKE.": "यह Ref No. हमारे रजिस्टर में नहीं है। दस्तावेज़ नकली हो सकता है।",
+"Please enter the Ref No. (like MAP/LTR/26-27/0005) and the 8-character code.": "Ref No. (जैसे MAP/LTR/26-27/0005) और 8 अक्षरों का कोड डालें।",
+"Document": "दस्तावेज़",
+"Issued on": "जारी होने की तारीख",
+"Issued to": "किसे जारी",
+"Role": "पद",
+"Territory": "इलाका",
+"Products": "प्रोडक्ट",
+"Valid": "मान्य",
+"Authorisation Certificate": "अधिकार प्रमाणपत्र",
+"Notice": "सूचना",
+"Scheme": "स्कीम",
+"Price List": "रेट लिस्ट",
+"Circular": "परिपत्र",
+"Letter": "पत्र",
+"Appointment Letter": "नियुक्ति पत्र",
+"Experience Letter": "अनुभव पत्र",
+"Salary Letter": "वेतन पत्र",
+"For order tracking, delivery coordination and fraud/spam prevention, this page records basic visit information (approximate location, IP address, device/browser type) when it loads. This information is used only by M A Products INDIA and is never sold or shared with third parties.": "ऑर्डर ट्रैकिंग, डिलीवरी और धोखाधड़ी/स्पैम रोकने के लिए यह पेज खुलते समय कुछ बुनियादी जानकारी दर्ज करता है (अंदाज़न जगह, IP पता, डिवाइस/ब्राउज़र)। यह जानकारी सिर्फ़ M A Products INDIA इस्तेमाल करती है, किसी को बेची या दी नहीं जाती।"
+},
+ ur: {
+"10-digit WhatsApp number": "10 ہندسوں کا WhatsApp نمبر",
+"Address": "پتہ",
+"Back to order form": "آرڈر فارم پر واپس",
+"Booked": "بُک ہوا",
+"Cancelled items": "منسوخ شدہ آئٹم",
+"Case": "کیس",
+"case": "کیس",
+"cases": "کیس",
+"Check": "جانچیں",
+"Check everything below, then submit to the company.": "نیچے سب کچھ دیکھ لیں، پھر کمپنی کو بھیجیں۔",
+"Checked": "جانچا گیا",
+"Checking…": "جانچ ہو رہی ہے…",
+"City": "شہر",
+"City is required": "شہر ضروری ہے",
+"Clear": "ہٹائیں",
+"Close": "بند کریں",
+"Confirm it's you": "تصدیق کریں کہ یہ آپ ہیں",
+"Continue without location": "لوکیشن کے بغیر آگے بڑھیں",
+"Copied": "کاپی ہو گیا",
+"Copy this tracking link:": "یہ ٹریکنگ لنک کاپی کریں:",
+"Copy tracking link": "ٹریکنگ لنک کاپی کریں",
+"Could not check right now. Please try again.": "ابھی جانچ نہیں ہو سکی۔ براہ کرم دوبارہ کوشش کریں۔",
+"Could not load your order right now. Please try again.": "ابھی آپ کا آرڈر نہیں کھل سکا۔ براہ کرم دوبارہ کوشش کریں۔",
+"Couldn't check that right now — check your connection and try again.": "ابھی جانچ نہیں ہو سکی — انٹرنیٹ دیکھیں اور دوبارہ کوشش کریں۔",
+"Couldn't get your location.": "آپ کی لوکیشن نہیں مل سکی۔",
+"Couldn't load the order form": "آرڈر فارم نہیں کھل سکا",
+"Couldn't load your last order right now.": "ابھی آپ کا پچھلا آرڈر نہیں مل سکا۔",
+"Customer / Party": "گاہک / پارٹی",
+"Customer Address": "گاہک کا پتہ",
+"Customer Address (optional)": "گاہک کا پتہ (ضروری نہیں)",
+"Customer name": "گاہک کا نام",
+"Date": "تاریخ",
+"Dispatched": "بھیج دیا گیا",
+"Done": "ہو گیا",
+"Enter a valid 10-digit WhatsApp number.": "درست 10 ہندسوں کا WhatsApp نمبر ڈالیں۔",
+"Enter a valid 10-digit number": "درست 10 ہندسوں کا نمبر ڈالیں",
+"WhatsApp number is required": "WhatsApp نمبر ضروری ہے",
+"Enter details as a new customer": "نئے گاہک کے طور پر تفصیل بھریں",
+"Enter the WhatsApp number you used to place the order.": "وہ WhatsApp نمبر ڈالیں جس سے آرڈر دیا تھا۔",
+"Enter the last 4 digits of the WhatsApp number on file for \"{name}\".": "\"{name}\" کے ریکارڈ والے WhatsApp نمبر کے آخری 4 ہندسے ڈالیں۔",
+"Every check is recorded (time and an anonymous device mark) to stop misuse.": "غلط استعمال روکنے کے لیے ہر جانچ درج ہوتی ہے (وقت اور ایک گمنام ڈیوائس نشان)۔",
+"Fetching the latest products from M A Products INDIA": "M A Products INDIA سے نئے پروڈکٹ لائے جا رہے ہیں",
+"Fill my last order": "میرا پچھلا آرڈر بھر دیں",
+"Filled {n} items from your order of {date}. Change anything you need.": "{date} کے آپ کے آرڈر سے {n} آئٹم بھر دیے۔ جو بدلنا ہو بدل لیں۔",
+"GSTIN (optional)": "GSTIN (ضروری نہیں)",
+"Getting your location…": "آپ کی لوکیشن لی جا رہی ہے…",
+"Hello, {name}!": "السلام علیکم، {name}!",
+"Item": "آئٹم",
+"Items ordered": "آرڈر کیے آئٹم",
+"LR Number": "LR نمبر",
+"Loading order form…": "آرڈر فارم کھل رہا ہے…",
+"Loading…": "لوڈ ہو رہا ہے…",
+"Location confirmed": "لوکیشن مل گئی",
+"Looking up your order…": "آپ کا آرڈر تلاش ہو رہا ہے…",
+"MRP": "MRP",
+"New document": "نئی دستاویز",
+"No WhatsApp number is on file for \"{name}\" — can't verify this match.": "\"{name}\" کا کوئی WhatsApp نمبر ریکارڈ میں نہیں — تصدیق نہیں ہو سکتی۔",
+"No earlier order found for this party.": "اس پارٹی کا کوئی پچھلا آرڈر نہیں ملا۔",
+"No orders found": "کوئی آرڈر نہیں ملا",
+"No orders match that WhatsApp number.": "اس WhatsApp نمبر سے کوئی آرڈر نہیں ملا۔",
+"No products available right now": "ابھی کوئی پروڈکٹ دستیاب نہیں",
+"Not me": "میں نہیں ہوں",
+"Not you?": "آپ نہیں ہیں؟",
+"OK": "ٹھیک ہے",
+"ORDER FORM": "آرڈر فارم",
+"Online checking is off right now": "آن لائن جانچ ابھی بند ہے",
+"Order": "آرڈر",
+"Order not found": "آرڈر نہیں ملا",
+"Order not submitted": "آرڈر نہیں گیا",
+"Order submitted!": "آرڈر بھیج دیا گیا!",
+"Party Name": "پارٹی کا نام",
+"Party name is required": "پارٹی کا نام ضروری ہے",
+"Pcs": "پیس",
+"pcs": "پیس",
+"Phone": "فون",
+"Planned dispatch": "ڈسپیچ کی طے شدہ تاریخ",
+"Please allow location access, or choose \"Continue without location\".": "لوکیشن کی اجازت دیں، یا \"لوکیشن کے بغیر آگے بڑھیں\" چنیں۔",
+"Please call the office to confirm this document.": "اس دستاویز کی تصدیق کے لیے دفتر میں فون کریں۔",
+"Please check back shortly, or retry below.": "تھوڑی دیر بعد دیکھیں، یا نیچے دوبارہ کوشش کریں۔",
+"Please check your internet connection and try again.": "انٹرنیٹ دیکھیں اور دوبارہ کوشش کریں۔",
+"Please try again in a moment.": "تھوڑی دیر میں دوبارہ کوشش کریں۔",
+"Preview unavailable — use Download above.": "جھلک نہیں دکھ رہی — اوپر Download دبائیں۔",
+"Ready": "تیار",
+"Reason": "وجہ",
+"Ref No.": "Ref No.",
+"Reset order": "آرڈر خالی کریں",
+"Retry": "دوبارہ کوشش کریں",
+"Review your order": "اپنا آرڈر دیکھ لیں",
+"Revoked on": "منسوخی کی تاریخ",
+"Search": "تلاش کریں",
+"Search an item (e.g. Castor 100ml)…": "آئٹم تلاش کریں (جیسے Castor 100ml)…",
+"Searching…": "تلاش جاری ہے…",
+"Share it instead?": "لوکیشن بھیجیں؟",
+"Share the tracking link on WhatsApp": "ٹریکنگ لنک WhatsApp پر بھیجیں",
+"Share this tracking page": "یہ ٹریکنگ صفحہ بھیجیں",
+"Size": "سائز",
+"Something went wrong": "کچھ گڑبڑ ہو گئی",
+"Something went wrong sending your order to the company (maybe a network issue).": "آرڈر کمپنی تک بھیجنے میں دقت آئی (شاید انٹرنیٹ کی وجہ سے)۔",
+"Submit Order": "آرڈر بھیجیں",
+"Submit order to company": "کمپنی کو آرڈر بھیجیں",
+"Submitting without location.": "لوکیشن کے بغیر بھیجا جا رہا ہے۔",
+"Submitting…": "بھیجا جا رہا ہے…",
+"This tracking link has expired": "یہ ٹریکنگ لنک پرانا ہو گیا ہے",
+"Today": "آج",
+"Tomorrow": "کل",
+"Too many checks from this phone — please wait a minute and try again.": "اس فون سے بہت زیادہ جانچ ہوئی — ایک منٹ رک کر دوبارہ کوشش کریں۔",
+"Total Pcs": "کل پیس",
+"Total Pieces": "کل پیس",
+"Total no of Cases Booked": "کل بُک ہوئے کیس",
+"Track Order": "آرڈر ٹریک کریں",
+"Track my order with M A Products INDIA:": "M A Products INDIA پر میرا آرڈر دیکھیں:",
+"Track your order": "اپنا آرڈر ٹریک کریں",
+"Tracking links stay active for 7 days after dispatch. Please contact M A Products INDIA directly if you need help.": "ٹریکنگ لنک ڈسپیچ کے 7 دن بعد تک چلتا ہے۔ مدد کے لیے براہ راست M A Products INDIA سے رابطہ کریں۔",
+"Try again": "دوبارہ کوشش کریں",
+"Type the Ref No. and the code printed on the letter or certificate. Or scan its QR code with your phone camera — it opens this page and checks by itself.": "خط یا سرٹیفکیٹ پر چھپا Ref No. اور کوڈ لکھیں۔ یا فون کے کیمرے سے اس کا QR کوڈ اسکین کریں — یہی صفحہ کھل کر خود جانچ کر دے گا۔",
+"Under Packing": "پیکنگ میں",
+"Valid for {n} more days": "{n} دن اور درست",
+"Valid from": "درست ہوگا",
+"Validity ended on": "میعاد ختم ہوئی",
+"Verification Code": "تصدیقی کوڈ",
+"Verified": "تصدیق ہو گئی",
+"Verify": "تصدیق کریں",
+"Verify a document": "دستاویز جانچیں",
+"View / Download LR": "LR دیکھیں / ڈاؤن لوڈ کریں",
+"View / Download Stock Photo": "اسٹاک فوٹو دیکھیں / ڈاؤن لوڈ کریں",
+"Download LR": "LR ڈاؤن لوڈ کریں",
+"Download Photo": "فوٹو ڈاؤن لوڈ کریں",
+"We couldn't find an order matching this link.": "اس لنک سے کوئی آرڈر نہیں ملا۔",
+"We couldn't generate a tracking link right now, but your order was still submitted.": "ابھی ٹریکنگ لنک نہیں بن سکا، لیکن آپ کا آرڈر بھیج دیا گیا ہے۔",
+"We opened WhatsApp with your order details as a backup — please make sure that message actually sends.": "بیک اپ کے لیے WhatsApp میں آپ کا آرڈر کھول دیا ہے — دیکھ لیں کہ وہ میسج واقعی چلا جائے۔",
+"Your order details are still here, so you can fix the problem above and try again.": "آپ کا آرڈر یہیں بھرا ہوا ہے — اوپر کی دقت ٹھیک کر کے دوبارہ بھیجیں۔",
+"Your order details are still here, so you can try again.": "آپ کا آرڈر یہیں بھرا ہوا ہے، دوبارہ کوشش کر سکتے ہیں۔",
+"We've received your order. WhatsApp should have opened with the details too.": "ہمیں آپ کا آرڈر مل گیا ہے۔ WhatsApp بھی آرڈر کے ساتھ کھل گیا ہوگا۔",
+"WhatsApp Number": "WhatsApp نمبر",
+"You'll review your order before it's sent.": "بھیجنے سے پہلے آپ اپنا آرڈر دیکھ سکیں گے۔",
+"e.g. Jaipur": "جیسے جے پور",
+"items": "آئٹم",
+"max": "زیادہ سے زیادہ",
+"there": "جی",
+"{n} item(s) from that order are not in the list any more.": "اس آرڈر کے {n} آئٹم اب فہرست میں نہیں ہیں۔",
+"‹ Edit order": "‹ آرڈر بدلیں",
+"Received": "موصول",
+"Preparing": "تیاری",
+"All Items are Ready": "سب تیار",
+"Packed": "پیک",
+"On hold": "رکا ہوا",
+"Rejected": "نامنظور",
+"Your order has been received and is waiting to be confirmed.": "آپ کا آرڈر مل گیا ہے، تصدیق کا انتظار ہے۔",
+"Your order is being prepared.": "آپ کا آرڈر تیار ہو رہا ہے۔",
+"All items for your order are ready.": "آپ کے آرڈر کے سارے آئٹم تیار ہیں۔",
+"Your order is packed and ready to dispatch.": "آپ کا آرڈر پیک ہے اور بھیجنے کے لیے تیار ہے۔",
+"Your order has been dispatched. Thank you!": "آپ کا آرڈر بھیج دیا گیا ہے۔ شکریہ!",
+"This order was not accepted. Please contact us for details.": "یہ آرڈر منظور نہیں ہوا۔ تفصیل کے لیے ہم سے رابطہ کریں۔",
+"Your order is on hold for now. We will update you soon — or call us.": "آپ کا آرڈر ابھی رکا ہوا ہے۔ ہم جلد بتائیں گے — یا ہمیں فون کریں۔",
+"GENUINE": "اصلی",
+"EXPIRED": "میعاد ختم",
+"NOT YET ACTIVE": "ابھی لاگو نہیں",
+"REVOKED": "منسوخ",
+"CORRECTED / REPLACED": "درست / تبدیل کیا گیا",
+"CODE DOES NOT MATCH": "کوڈ میل نہیں کھاتا",
+"NOT FOUND": "نہیں ملا",
+"CHECK THE ENTRY": "اندراج جانچیں",
+"This document was issued by M A Products INDIA.": "یہ دستاویز M A Products INDIA نے جاری کی ہے۔",
+"This is a genuine document, but its validity has ended.": "یہ اصلی دستاویز ہے، لیکن اس کی میعاد ختم ہو چکی ہے۔",
+"This is a genuine document, but it is not valid yet.": "یہ اصلی دستاویز ہے، لیکن ابھی لاگو نہیں ہوئی۔",
+"This document is no longer valid.": "یہ دستاویز اب درست نہیں۔",
+"This document was corrected. A new document replaces it.": "یہ دستاویز درست کی گئی ہے۔ اس کی جگہ نئی دستاویز ہے۔",
+"The code does not match. The document may be FAKE or altered. Please contact the office.": "کوڈ میل نہیں کھاتا۔ دستاویز نقلی یا بدلی ہوئی ہو سکتی ہے۔ دفتر سے رابطہ کریں۔",
+"This Ref No. is not in our register. The document may be FAKE.": "یہ Ref No. ہمارے رجسٹر میں نہیں۔ دستاویز نقلی ہو سکتی ہے۔",
+"Please enter the Ref No. (like MAP/LTR/26-27/0005) and the 8-character code.": "Ref No. (جیسے MAP/LTR/26-27/0005) اور 8 حروف کا کوڈ ڈالیں۔",
+"Document": "دستاویز",
+"Issued on": "جاری ہونے کی تاریخ",
+"Issued to": "کسے جاری",
+"Role": "عہدہ",
+"Territory": "علاقہ",
+"Products": "پروڈکٹ",
+"Valid": "درست",
+"Authorisation Certificate": "اختیار نامہ",
+"Notice": "نوٹس",
+"Scheme": "اسکیم",
+"Price List": "ریٹ لسٹ",
+"Circular": "سرکلر",
+"Letter": "خط",
+"Appointment Letter": "تقرر نامہ",
+"Experience Letter": "تجربہ نامہ",
+"Salary Letter": "تنخواہ نامہ",
+"For order tracking, delivery coordination and fraud/spam prevention, this page records basic visit information (approximate location, IP address, device/browser type) when it loads. This information is used only by M A Products INDIA and is never sold or shared with third parties.": "آرڈر ٹریکنگ، ڈلیوری اور دھوکہ دہی/اسپیم روکنے کے لیے یہ صفحہ کھلتے وقت کچھ بنیادی معلومات درج کرتا ہے (اندازاً جگہ، IP پتہ، ڈیوائس/براؤزر)۔ یہ معلومات صرف M A Products INDIA استعمال کرتی ہے، کسی کو بیچی یا دی نہیں جاتی۔"
+} };
+
+/* =========================================================================
+   ROUND 127 (2026-12-08) -- the order form catches up with OMS
+   - New, lighter public endpoints (Document Verification codebase, region
+     asia-south2): formCatalog / formParty / formTrack / formLastOrder /
+     verifyPublic. If they are not deployed yet (or fail), the form quietly
+     uses the old public functions exactly as before.
+   - Refreshes only while the page is on screen, and much less often.
+   - "On hold" orders, the planned dispatch day, Hindi / Urdu, icons instead
+     of emoji, "Fill my last order", WhatsApp share, and the public
+     document check (order.maproductsindia.com/verify).
+   ========================================================================= */
+const FORM_API = 'https://asia-south2-oms-m-a-products-india.cloudfunctions.net';
+let apiMode = 'new';   // catalog + party search: 'new' until a new endpoint fails once, then 'old'
+let trackApi = 'new';  // tracking: same idea, separately
+
+// ---------- icons (no emoji: they look different on every phone) ----------
+const IC = {
+  search:'<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/>',
+  truck:'<path d="M3 6h11v9H3z"/><path d="M14 9h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/>',
+  shield:'<path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6z"/><path d="M9 12l2 2 4-4"/>',
+  alert:'<path d="M12 3l9.5 17h-19z"/><path d="M12 10v4.5M12 17.5v.5"/>',
+  box:'<path d="M3.5 7.5L12 3l8.5 4.5v9L12 21l-8.5-4.5z"/><path d="M3.5 7.5L12 12l8.5-4.5M12 12v9"/>',
+  wifi:'<path d="M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0"/><path d="M12 19h.01"/><path d="M3 3l18 18"/>',
+  refresh:'<path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/>',
+  lock:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/>',
+  check:'<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+  checkc:'<circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/>',
+  file:'<path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13h6M9 17h6"/>',
+  clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  hourglass:'<path d="M6 3h12M6 21h12M7 3c0 5 10 5 10 9s-10 4-10 9M17 3c0 5-10 5-10 9s10 4 10 9"/>',
+  pin:'<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
+  copy:'<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/>',
+  tools:'<path d="M14.5 6.5a4 4 0 0 0 5 5L12 19l-3-3 7.5-7.5"/><path d="M5 19l3-3"/>',
+  pause:'<circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/>',
+  x:'<path d="M6 6l12 12M18 6L6 18"/>',
+  xc:'<circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/>',
+  history:'<path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="M12 8v4l3 2"/>',
+  share:'<circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/>',
+  download:'<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>',
+  edit:'<path d="M4 20h4L19 9l-4-4L4 16z"/>',
+  help:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14M12 17h.01"/>',
+  stop:'<circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/>',
+  phone:'<path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/>',
+  back:'<path d="M15 5l-7 7 7 7"/>',
+};
+function ic(k, cls){ return `<svg class="ic${cls ? ' ' + cls : ''}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[k] || ''}</svg>`; }
+
+// ---------- language ----------
+let LANG = (function(){ try{ const v = localStorage.getItem('maForm:lang'); if(v === 'en' || v === 'hi' || v === 'ur') return v; }catch(e){} return 'en'; })();
+function t(s, vars){
+  let out = (LANG !== 'en' && I18N[LANG] && I18N[LANG][s]) || s;
+  if(vars) Object.keys(vars).forEach(k=>{ out = out.split('{' + k + '}').join(vars[k]); });
+  return out;
+}
+function applyLang(){
+  document.documentElement.lang = LANG === 'en' ? 'en' : LANG;
+  document.documentElement.dir = LANG === 'ur' ? 'rtl' : 'ltr';
+}
+function setLang(l){
+  LANG = (l === 'hi' || l === 'ur') ? l : 'en';
+  try{ localStorage.setItem('maForm:lang', LANG); }catch(e){}
+  applyLang(); render();
+}
+function langSwitchHtml(){
+  const b = (k, label)=>`<button type="button" class="lang-btn${LANG === k ? ' on' : ''}" onclick="setLang('${k}')" lang="${k}" aria-pressed="${LANG === k}">${label}</button>`;
+  return `<div class="lang-switch" role="group" aria-label="Language">${b('en', 'EN')}${b('hi', 'हिं')}${b('ur', 'اُردو')}</div>`;
+}
+applyLang();
+
+// ---------- dates (India's own day, not UTC: before 5:30 am the form used to show yesterday) ----------
+function localDateKey(ts){ const d = new Date(ts == null ? Date.now() : ts); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+function uiLocale(){ return LANG === 'hi' ? 'hi-IN' : 'en-GB'; }
+function fmtD(ts){ try{ return new Date(ts).toLocaleDateString(uiLocale(), { day:'numeric', month:'short', year:'numeric' }); }catch(e){ return ''; } }
+function fmtDayKey(key, withYear){ try{ return new Date(key + 'T12:00:00').toLocaleDateString(uiLocale(), withYear ? { day:'numeric', month:'short', year:'numeric' } : { weekday:'short', day:'numeric', month:'short' }); }catch(e){ return key; } }
+function dayLabel(key){
+  const today = localDateKey(Date.now()), tm = new Date(); tm.setHours(12, 0, 0, 0); tm.setDate(tm.getDate() + 1);
+  if(key === today) return t('Today');
+  if(key === localDateKey(tm.getTime())) return t('Tomorrow');
+  return fmtDayKey(key);
+}
+// the day admin planned this order to go out (OMS "Dispatch plan") -- only while it is still ahead
+function plannedDispatchHtml(o, small){
+  if(!o || !o.dispatchOn || ['processed','rejected','hold'].includes(o.status)) return '';
+  if(o.dispatchOn < localDateKey(Date.now())) return '';
+  return `<div class="plan-box${small ? ' small' : ''}">${ic('truck')}<span>${esc(t('Planned dispatch'))}: <b>${esc(dayLabel(o.dispatchOn))}</b></span></div>`;
+}
+
+// ---------- party name search on the server (the full party list is no longer sent to every visitor) ----------
+let partyResults = [], partyQuery = '', _partyTimer = null;
+function schedulePartySearch(q){
+  clearTimeout(_partyTimer);
+  const query = q.trim().toLowerCase();
+  if(query.length < 4){ partyResults = []; partyQuery = ''; return; }
+  _partyTimer = setTimeout(async ()=>{
+    try{
+      const res = await fetchWithTimeout(`${FORM_API}/formParty?q=${encodeURIComponent(query)}&_=${Date.now()}`, undefined, 10000);
+      if(!res.ok) return;
+      const j = await res.json();
+      if(custName.trim().toLowerCase() !== query) return; // typed on meanwhile
+      partyResults = (j && j.data && j.data.parties) || []; partyQuery = query;
+      if(nameSuggestOpen && !partyLocked) refreshSuggestList();
+    }catch(e){}
+  }, 300);
+}
+// redraw only the suggestion list, so the name box keeps the cursor and the keyboard
+function refreshSuggestList(){
+  const old = document.querySelector('.name-suggest-list');
+  const html = nameSuggestListHtml();
+  if(old){ if(html) old.outerHTML = html; else old.remove(); return; }
+  const input = document.getElementById('custName');
+  if(input && html) input.insertAdjacentHTML('afterend', html);
+}
+
+// ---------- "Fill my last order" (only after the party proved the last 4 digits) ----------
+let verifiedCust = null;   // { id, last4 }
+let lastOrderBusy = false, lastOrderMsg = '';
+async function fillLastOrder(){
+  if(!verifiedCust || lastOrderBusy) return;
+  lastOrderBusy = true; lastOrderMsg = ''; render();
+  try{
+    const res = await fetchWithTimeout(`${FORM_API}/formLastOrder?customerId=${encodeURIComponent(verifiedCust.id)}&last4=${encodeURIComponent(verifiedCust.last4)}&_=${Date.now()}`, undefined, 15000);
+    const j = res.ok ? await res.json() : null;
+    if(!j || !j.ok){ lastOrderMsg = t("Couldn't load your last order right now."); }
+    else if(!j.order){ lastOrderMsg = t('No earlier order found for this party.'); }
+    else {
+      const byKey = {}; CATALOG.forEach(cat=>cat.items.forEach(it=>{ byKey[it.key] = it; }));
+      let filled = 0, missing = 0;
+      j.order.items.forEach(li=>{
+        const it = byKey[li.key]; const q = Number(li.qty) || 0;
+        if(!it || q <= 0){ missing++; return; }
+        const cs = it.caseSize || 0, max = cs ? FORM_MAX_CASES * cs : FORM_MAX_PC_NO_CASE, qq = Math.min(q, max);
+        if(cs && qq % cs === 0){ it.cases = String(qq / cs); it.qty = ''; }
+        else if(cs){ const c = Math.floor(qq / cs); it.cases = c ? String(c) : ''; it.qty = String(qq % cs); }
+        else { it.qty = String(qq); it.cases = ''; }
+        filled++;
+      });
+      CATALOG.forEach((cat, idx)=>{ if(cat.items.some(it=>totalPcs(it) > 0)) expandedCats.add(idx); });
+      lastOrderMsg = t('Filled {n} items from your order of {date}. Change anything you need.', { n: filled, date: j.order.createdAt ? fmtD(j.order.createdAt) : '' })
+        + (missing ? ' ' + t('{n} item(s) from that order are not in the list any more.', { n: missing }) : '');
+    }
+  }catch(e){ lastOrderMsg = t("Couldn't load your last order right now."); }
+  lastOrderBusy = false; render();
+}
+
+// ---------- share ----------
+function shareTrackLink(link){
+  const text = t('Track my order with M A Products INDIA:') + ' ' + link;
+  if(navigator.share){ navigator.share({ title: COMPANY_NAME, text, url: link }).catch(()=>{}); return; }
+  window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank');
+}
+
+// ---------- public document check (/verify) ----------
+const VF_TYPES = { certificate:'Authorisation Certificate', notice:'Notice', scheme:'Scheme', price:'Price List', circular:'Circular', letter:'Letter', appointment:'Appointment Letter', experience:'Experience Letter', salary:'Salary Letter' };
+let vf = { ref:'', code:'', busy:false, res:null, err:'' };
+function vfParse(txt){
+  const s = String(txt || '');
+  const r = s.match(/Ref\s*:\s*(\S+)/i), c = s.match(/Code\s*:\s*([A-Z2-7O018]{4}-?[A-Z2-7O018]{4})/i);
+  let lr = null, lc = null;
+  try{ const m = s.match(/[?&]ref=([^&\s]+)/i), n = s.match(/[?&]code=([^&\s]+)/i); if(m) lr = decodeURIComponent(m[1]); if(n) lc = decodeURIComponent(n[1]); }catch(e){}
+  return { ref: r ? r[1] : lr, code: c ? c[1] : lc };
+}
+function openVerifyMode(){ pageMode = 'verify'; vf = { ref:'', code:'', busy:false, res:null, err:'' }; render(); window.scrollTo(0, 0); }
+async function runVerify(){
+  const ref = String(vf.ref || '').trim(), code = String(vf.code || '').trim();
+  if(!ref || !code){ vf.res = { result:'bad_input', ref:null, checkedAt:Date.now() }; vf.err = ''; render(); return; }
+  if(vf.busy) return;
+  vf.busy = true; vf.err = ''; render();
+  try{
+    const res = await fetchWithTimeout(`${FORM_API}/verifyPublic?ref=${encodeURIComponent(ref)}&code=${encodeURIComponent(code)}&_=${Date.now()}`, undefined, 15000);
+    if(res.status === 429){ vf.res = null; vf.err = t('Too many checks from this phone — please wait a minute and try again.'); }
+    else { const j = await res.json(); if(j && j.result){ vf.res = j; } else { vf.res = null; vf.err = t('Could not check right now. Please try again.'); } }
+  }catch(e){ vf.res = null; vf.err = t('Could not check right now. Please try again.'); }
+  vf.busy = false; render();
+}
+function vfDate(s){ return s ? fmtDayKey(s, true) : ''; }
+function verifyResultHtml(r){
+  if(!r) return '';
+  if(r.result === 'off') return `<div class="vr-card vr-warn" role="status"><div class="vr-head">${ic('help')}<div><div class="vr-title">${esc(t('Online checking is off right now'))}</div><div class="vr-msg">${esc(t('Please call the office to confirm this document.'))}</div></div></div></div>`;
+  const d = r.doc || {};
+  const k = {
+    genuine:  { cls:'ok',   ico:'checkc', title:'GENUINE', msg:'This document was issued by M A Products INDIA.' },
+    expired:  { cls:'warn', ico:'clock',  title:'EXPIRED', msg:'This is a genuine document, but its validity has ended.' },
+    not_yet:  { cls:'warn', ico:'clock',  title:'NOT YET ACTIVE', msg:'This is a genuine document, but it is not valid yet.' },
+    revoked:  { cls:'bad',  ico:'stop',   title:'REVOKED', msg:'This document is no longer valid.' },
+    replaced: { cls:'rep',  ico:'edit',   title:'CORRECTED / REPLACED', msg:'This document was corrected. A new document replaces it.' },
+    mismatch: { cls:'bad',  ico:'alert',  title:'CODE DOES NOT MATCH', msg:'The code does not match. The document may be FAKE or altered. Please contact the office.' },
+    not_found:{ cls:'bad',  ico:'alert',  title:'NOT FOUND', msg:'This Ref No. is not in our register. The document may be FAKE.' },
+    bad_input:{ cls:'warn', ico:'help',   title:'CHECK THE ENTRY', msg:'Please enter the Ref No. (like MAP/LTR/26-27/0005) and the 8-character code.' },
+  }[r.result] || { cls:'warn', ico:'help', title:String(r.result || ''), msg:'' };
+  const row = (label, val)=>val ? `<div class="vr-row"><span>${esc(t(label))}</span><b>${esc(val)}</b></div>` : '';
+  const details = ['genuine','expired','not_yet','revoked','replaced'].includes(r.result);
+  const validity = (d.valid_from || d.valid_until) ? `${vfDate(d.valid_from) || '…'} – ${vfDate(d.valid_until) || '…'}` : '';
+  let extra = '';
+  if(r.result === 'genuine' && typeof r.daysLeft === 'number') extra = `<div class="vr-days">${esc(t('Valid for {n} more days', { n: r.daysLeft }))}</div>`;
+  if(r.result === 'expired' && d.valid_until) extra = `<div class="vr-days">${esc(t('Validity ended on'))} <b>${esc(vfDate(d.valid_until))}</b></div>`;
+  if(r.result === 'not_yet' && d.valid_from) extra = `<div class="vr-days">${esc(t('Valid from'))} <b>${esc(vfDate(d.valid_from))}</b></div>`;
+  if(r.result === 'revoked') extra = `<div class="vr-days">${esc(t('Revoked on'))} <b>${esc(vfDate(d.revoked_on))}</b>${d.revoke_reason ? `<div class="vr-reason">${esc(t('Reason'))}: ${esc(d.revoke_reason)}</div>` : ''}</div>`;
+  if(r.result === 'replaced' && d.replaced_by) extra = `<div class="vr-days">${esc(t('New document'))}: <b class="mono">${esc(d.replaced_by)}</b></div>`;
+  return `<div class="vr-card vr-${k.cls}" role="status">
+    <div class="vr-head">${ic(k.ico)}<div><div class="vr-title">${esc(t(k.title))}</div><div class="vr-msg">${esc(t(k.msg))}</div></div></div>
+    ${extra}
+    ${details ? `<div class="vr-grid">${row('Document', t(VF_TYPES[d.doc_type] || d.doc_type || ''))}${row('Ref No.', d.ref)}${row('Issued on', vfDate(d.issue_date))}${row('Issued to', d.party_name)}${row('Role', d.role_label)}${row('Territory', d.territory)}${row('Products', d.products)}${row('Valid', validity)}</div>`
+      : (r.ref ? `<div class="vr-grid">${row('Ref No.', r.ref)}</div>` : '')}
+    <div class="vr-foot">${esc(t('Checked'))} ${esc(fmtD(r.checkedAt || Date.now()))}</div>
+  </div>`;
+}
+function renderVerifyMode(){
+  const app = document.getElementById('app');
+  app.innerHTML = `
+    ${langSwitchHtml()}
+    ${trackCompanyHeaderHtml()}
+    <button type="button" class="track-back-btn" onclick="closeTrackMode()">${ic('back')} ${esc(t('Back to order form'))}</button>
+    <div class="track-search-card vf-card">
+      <h2>${ic('shield')} ${esc(t('Verify a document'))}</h2>
+      <div class="sub">${esc(t('Type the Ref No. and the code printed on the letter or certificate. Or scan its QR code with your phone camera — it opens this page and checks by itself.'))}</div>
+      <form id="vfForm" class="vf-form" autocomplete="off" onsubmit="event.preventDefault();runVerify();">
+        <label class="vf-l" for="vfRef">${esc(t('Ref No.'))}</label>
+        <input id="vfRef" type="text" autocapitalize="characters" spellcheck="false" maxlength="40" placeholder="MAP/LTR/26-27/0005" value="${esc(vf.ref)}" oninput="vf.ref=this.value" onpaste="setTimeout(()=>{ const p=vfParse(this.value); if(p.ref && p.code){ vf.ref=p.ref; vf.code=p.code; render(); runVerify(); } },0)">
+        <label class="vf-l" for="vfCode">${esc(t('Verification Code'))}</label>
+        <input id="vfCode" type="text" autocapitalize="characters" spellcheck="false" maxlength="12" placeholder="XXXX-XXXX" value="${esc(vf.code)}" oninput="vf.code=this.value">
+        <button type="submit" class="track-search-btn vf-go" ${vf.busy ? 'disabled' : ''}>${vf.busy ? esc(t('Checking…')) : ic('shield') + ' ' + esc(t('Check'))}</button>
+      </form>
+    </div>
+    ${vf.err ? `<div class="track-state-card" style="margin-top:14px;"><div class="track-state-icon">${ic('alert')}</div><div class="track-state-desc">${esc(vf.err)}</div></div>` : ''}
+    <div style="margin-top:14px;">${verifyResultHtml(vf.res)}</div>
+    <div class="privacy-note" style="margin-bottom:24px;">${esc(t('Every check is recorded (time and an anonymous device mark) to stop misuse.'))}</div>`;
+}
+
+// ---------- refresh only while the page is on screen ----------
+const POLL_MS = { catalog: 5 * 60 * 1000, trackLink: 60 * 1000, trackPhone: 3 * 60 * 1000 };
+let _lastCatalogAt = Date.now(), _lastTrackAt = Date.now();
+function pollTick(){
+  if(typeof document !== 'undefined' && document.visibilityState === 'hidden') return;
+  const now = Date.now();
+  if(pageMode === 'track'){
+    if(trackDirectId && trackDirectState === 'found'){ if(now - _lastTrackAt >= POLL_MS.trackLink) loadDirectTrackOrder(true); }
+    else if(Array.isArray(trackResults) && now - _lastTrackAt >= POLL_MS.trackPhone) searchOrdersByPhone(true);
+  } else if(pageMode === 'order' && catalogLoaded && now - _lastCatalogAt >= POLL_MS.catalog){
+    _lastCatalogAt = now; refreshLiveCatalogSilent();
+  }
+}
 
 function render(){
   const app = document.getElementById('app');
   if(pageMode === 'track'){ renderTrackMode(); return; }
+  if(pageMode === 'verify'){ renderVerifyMode(); return; } // ROUND 127
   if(!catalogLoaded){
     app.innerHTML = catalogLoadFailed ? renderCatalogFailedScreen() : renderCatalogLoadingScreen();
     if(catalogLoadFailed) bindCatalogFailedScreen();
@@ -1302,25 +2007,29 @@ function render(){
   const anyQty = lineCount > 0;
 
   app.innerHTML = `
+    ${langSwitchHtml()}
     <header>
       <div class="brand">
         <img src="${COMPANY_LOGO}" alt="${COMPANY_NAME}" class="brand-logo-img" />
-        <h1>M.A. Products <span style="color:var(--gold)">(India)</span></h1>
-        <div class="tag">ORDER FORM</div>
+        <h1>M A Products <span style="color:var(--gold)">INDIA</span></h1>
+        <div class="tag">${esc(t('ORDER FORM'))}</div>
         <div class="addr">
           +91-9312725028, +91-9266725028 &nbsp;|&nbsp; maproductsindia@gmail.com<br>
           ${esc(COMPANY_ADDRESS)}<br>
           GSTIN: ${esc(COMPANY_GSTIN)}
         </div>
       </div>
-      <button type="button" class="track-order-btn" onclick="openTrackMode()">🔍 Track Order</button>
+      <div class="head-actions">
+        <button type="button" class="track-order-btn" onclick="openTrackMode()">${ic('search')} ${esc(t('Track Order'))}</button>
+        <button type="button" class="track-order-btn" onclick="openVerifyMode()">${ic('shield')} ${esc(t('Verify a document'))}</button>
+      </div>
       <div class="meta-fields">
         <div class="field">
-          <label>Date</label>
+          <label>${esc(t('Date'))}</label>
           <input id="custDate" type="date" value="${esc(custDate)}" oninput="updateMeta(this)">
         </div>
         <div class="field" style="position:relative;">
-          <label>Customer / Party <span class="required-mark">*</span></label>
+          <label>${esc(t('Customer / Party'))} <span class="required-mark">*</span></label>
           <!-- BUG FIX (Round 10 audit, self-XSS): value was interpolated raw --
                typing a double-quote character followed by an event-handler
                attribute into this SAME field would break out of the
@@ -1330,28 +2039,29 @@ function render(){
                render()/updateMeta). esc() HTML-entity-encodes quotes and
                angle-brackets, which is exactly what's needed inside a
                double-quoted HTML attribute. -->
-          <input id="custName" autocomplete="off" class="${formErrors.custName?'input-error':''}" value="${esc(custName)}" placeholder="Customer name" oninput="updateMeta(this)" ${partyLocked?'readonly style="background:var(--bg-warm);color:var(--ink-soft);"':''}>
-          ${formErrors.custName ? '<div class="field-error">Party name is required</div>' : ''}
+          <input id="custName" autocomplete="off" class="${formErrors.custName?'input-error':''}" value="${esc(custName)}" placeholder="${esc(t('Customer name'))}" oninput="updateMeta(this)" ${partyLocked?'readonly style="background:var(--bg-warm);color:var(--ink-soft);"':''}>
+          ${formErrors.custName ? `<div class="field-error">${esc(t('Party name is required'))}</div>` : ''}
           ${nameSuggestOpen && !partyLocked ? nameSuggestListHtml() : ''}
         </div>
         ${pendingMatch ? verifyBlockHtml() : ''}
-        ${partyLocked ? `<div class="field"><div class="mono" style="background:var(--bg-warm);border-radius:10px;padding:10px 12px;font-size:12px;">✅ Verified — <b>${esc(custName)}</b>${custCity?`, ${esc(custCity)}`:''}. <a href="#" onclick="clearPartyMatch();return false;" style="color:var(--primary);">Not you?</a></div></div>` : pendingMatch ? '' : `
+        ${partyLocked ? `<div class="field"><div class="mono" style="background:var(--bg-warm);border-radius:10px;padding:10px 12px;font-size:12px;font-family:var(--f-body);">${ic('checkc')} ${esc(t('Verified'))} — <b>${esc(custName)}</b>${custCity?`, ${esc(custCity)}`:''}. <a href="#" onclick="clearPartyMatch();return false;" style="color:var(--green-dark);">${esc(t('Not you?'))}</a>
+          ${verifiedCust && apiMode === 'new' ? `<div><button type="button" class="last-order-btn" ${lastOrderBusy ? 'disabled' : ''} onclick="fillLastOrder()">${ic('history')} ${esc(lastOrderBusy ? t('Loading…') : t('Fill my last order'))}</button>${lastOrderMsg ? `<div class="last-order-msg">${esc(lastOrderMsg)}</div>` : ''}</div>` : ''}</div></div>` : pendingMatch ? '' : `
         <div class="field">
-          <label>WhatsApp Number <span class="required-mark">*</span></label>
-          <input id="custPhone" type="tel" inputmode="numeric" maxlength="10" class="${formErrors.custPhone?'input-error':''}" value="${esc(custPhone)}" placeholder="10-digit WhatsApp number" oninput="updateMeta(this)">
-          ${formErrors.custPhone ? `<div class="field-error">${custPhone.trim() ? 'Enter a valid 10-digit number' : 'WhatsApp number is required'}</div>` : ''}
+          <label>${esc(t('WhatsApp Number'))} <span class="required-mark">*</span></label>
+          <input id="custPhone" type="tel" inputmode="numeric" maxlength="10" class="${formErrors.custPhone?'input-error':''}" value="${esc(custPhone)}" placeholder="${esc(t('10-digit WhatsApp number'))}" oninput="updateMeta(this)">
+          ${formErrors.custPhone ? `<div class="field-error">${esc(t(custPhone.trim() ? 'Enter a valid 10-digit number' : 'WhatsApp number is required'))}</div>` : ''}
         </div>
         <div class="field">
-          <label>City <span class="required-mark">*</span></label>
-          <input id="custCity" class="${formErrors.custCity?'input-error':''}" value="${esc(custCity)}" placeholder="e.g. Jaipur" oninput="updateMeta(this)">
-          ${formErrors.custCity ? '<div class="field-error">City is required</div>' : ''}
+          <label>${esc(t('City'))} <span class="required-mark">*</span></label>
+          <input id="custCity" class="${formErrors.custCity?'input-error':''}" value="${esc(custCity)}" placeholder="${esc(t('e.g. Jaipur'))}" oninput="updateMeta(this)">
+          ${formErrors.custCity ? `<div class="field-error">${esc(t('City is required'))}</div>` : ''}
         </div>
         <div class="field">
-          <label>Customer Address (optional)</label>
-          <input id="custAddress" value="${esc(custAddress)}" placeholder="Customer Address" oninput="updateMeta(this)">
+          <label>${esc(t('Customer Address (optional)'))}</label>
+          <input id="custAddress" value="${esc(custAddress)}" placeholder="${esc(t('Customer Address'))}" oninput="updateMeta(this)">
         </div>
         <div class="field">
-          <label>GSTIN (optional)</label>
+          <label>${esc(t('GSTIN (optional)'))}</label>
           <input id="custGstin" style="text-transform:uppercase;" value="${esc(custGstin)}" placeholder="22AAAAA0000A1Z5" oninput="updateMeta(this)">
         </div>`}
       </div>
@@ -1366,8 +2076,8 @@ function render(){
            inject arbitrary markup into this customer's own page (self-XSS).
            Also added a maxlength -- this is a search box, not a form field,
            and had no length cap at all before. -->
-      <input id="itemSearch" type="text" maxlength="120" placeholder="🔎 Search an item (e.g. Castor 100ml)…" value="${esc(searchQuery)}" oninput="updateSearch(this)">
-      ${searchQuery ? `<button type="button" class="search-clear" onclick="searchQuery='';render();">✕</button>` : ''}
+      <input id="itemSearch" type="text" maxlength="120" placeholder="${esc(t('Search an item (e.g. Castor 100ml)…'))}" value="${esc(searchQuery)}" oninput="updateSearch(this)">
+      ${searchQuery ? `<button type="button" class="search-clear" onclick="searchQuery='';render();" aria-label="${esc(t('Clear'))}">${ic('x')}</button>` : ''}
     </div>
 
     ${CATALOG.length===0 ? `
@@ -1380,10 +2090,10 @@ function render(){
          retry. Now shows an explicit message + retry, matching the tone of
          renderCatalogFailedScreen. -->
     <div style="text-align:center;padding:36px 20px;color:var(--ink-soft);">
-      <div style="font-size:30px;margin-bottom:8px;">📦</div>
-      <div style="font-weight:600;font-size:14px;margin-bottom:4px;">No products available right now</div>
-      <div style="font-size:12.5px;margin-bottom:16px;">Please check back shortly, or retry below.</div>
-      <button type="button" class="track-search-btn" onclick="retryEmptyCatalog()" style="padding:10px 24px;">↻ Retry</button>
+      <div class="track-state-icon" style="margin-bottom:8px;">${ic('box')}</div>
+      <div style="font-weight:600;font-size:14px;margin-bottom:4px;">${esc(t('No products available right now'))}</div>
+      <div style="font-size:12.5px;margin-bottom:16px;">${esc(t('Please check back shortly, or retry below.'))}</div>
+      <button type="button" class="track-search-btn" onclick="retryEmptyCatalog()" style="padding:10px 24px;">${ic('refresh')} ${esc(t('Retry'))}</button>
     </div>
     ` : ''}
     ${CATALOG.map((cat, idx) => {
@@ -1396,7 +2106,7 @@ function render(){
         <button type="button" class="category-title ${isOpen?'open':''}" onclick="toggleCat(${idx})">
           <span class="cat-title-left">${dropIcon}${cat.cat}</span>
           <span class="cat-title-right">
-            ${lineCount>0 ? `<span class="cat-badge">${pieces} pcs</span>` : ''}
+            ${lineCount>0 ? `<span class="cat-badge">${pieces} ${esc(t('pcs'))}</span>` : ''}
             <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 9L12 15L18 9" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </span>
         </button>
@@ -1404,12 +2114,12 @@ function render(){
         <table>
           <thead>
             <tr>
-              <th>Item</th>
-              <th>Size</th>
-              <th class="num">MRP</th>
-              <th class="num">Pcs</th>
-              <th class="num">Case</th>
-              <th class="num">Total Pcs</th>
+              <th>${esc(t('Item'))}</th>
+              <th>${esc(t('Size'))}</th>
+              <th class="num">${esc(t('MRP'))}</th>
+              <th class="num">${esc(t('Pcs'))}</th>
+              <th class="num">${esc(t('Case'))}</th>
+              <th class="num">${esc(t('Total Pcs'))}</th>
             </tr>
           </thead>
           <tbody>
@@ -1431,7 +2141,7 @@ function render(){
                 <td class="num"><input class="qty-input" type="number" min="0" max="${hasCase?FORM_MAX_CASES*it.caseSize:FORM_MAX_PC_NO_CASE}" value="${it.qty||''}" placeholder="0" oninput="updateField('${it.id}','qty',this.value)"></td>
                 <td class="num">
                   ${hasCase
-                    ? `<input class="qty-input" type="number" min="0" max="${FORM_MAX_CASES}" value="${it.cases||''}" placeholder="0" oninput="updateField('${it.id}','cases',this.value)"><span class="case-size-hint">×${it.caseSize}/case · max ${FORM_MAX_CASES}</span>`
+                    ? `<input class="qty-input" type="number" min="0" max="${FORM_MAX_CASES}" value="${it.cases||''}" placeholder="0" oninput="updateField('${it.id}','cases',this.value)"><span class="case-size-hint">×${it.caseSize}/${esc(tr('case'))} · ${esc(tr('max'))} ${FORM_MAX_CASES}</span>`
                     : `<span class="dash">—</span>`
                   }
                 </td>
@@ -1446,25 +2156,25 @@ function render(){
 
     <div class="summary">
       <div class="summary-inner">
-        <div class="sum-row"><span>Items ordered</span><span>${lineCount}</span></div>
-        <div class="sum-row total"><span>Total Pieces</span><span>${totalPieces}</span></div>
+        <div class="sum-row"><span>${esc(t('Items ordered'))}</span><span>${lineCount}</span></div>
+        <div class="sum-row total"><span>${esc(t('Total Pieces'))}</span><span>${totalPieces}</span></div>
       </div>
       <div class="actions-row">
-        <button class="btn-reset" onclick="resetAll()">Reset order</button>
+        <button class="btn-reset" onclick="resetAll()">${esc(t('Reset order'))}</button>
       </div>
     </div>
 
-    <div class="privacy-note">For order tracking, delivery coordination and fraud/spam prevention, this page records basic visit information (approximate location, IP address, device/browser type) when it loads. This information is used only by M.A. Products (India) and is never sold or shared with third parties.</div>
+    <div class="privacy-note">${esc(t(PRIVACY_TEXT))}</div>
 
     <div class="sticky-bar">
       <div class="sticky-inner">
         <div class="sticky-total">
-          <div class="label">Total Pieces</div>
-          <div class="value">${totalPieces} pcs &nbsp;·&nbsp; ${lineCount} items</div>
+          <div class="label">${esc(t('Total Pieces'))}</div>
+          <div class="value">${totalPieces} ${esc(t('pcs'))} &nbsp;·&nbsp; ${lineCount} ${esc(t('items'))}</div>
         </div>
-        <button class="btn-wa" ${anyQty && !submitting?'':'disabled'} onclick="openOrderConfirm()">${submitting?'Submitting…':'Submit Order'}</button>
+        <button class="btn-wa" ${anyQty && !submitting?'':'disabled'} onclick="openOrderConfirm()">${esc(submitting ? t('Submitting…') : t('Submit Order'))}</button>
       </div>
-      <div class="submit-note">You'll review your order before it's sent.</div>
+      <div class="submit-note">${esc(t("You'll review your order before it's sent."))}</div>
     </div>
   `;
 }
@@ -1502,12 +2212,12 @@ function maskPhone(p){
 function nameSuggestListHtml(){
   const typed = custName.trim().toLowerCase();
   if(typed.length < 4) return '';
-  const matches = knownCustomers.filter(c => (c.name||'').toLowerCase().includes(typed)).slice(0, 8);
+  const matches = apiMode === 'new' ? (partyQuery === typed ? partyResults : []) : knownCustomers.filter(c => (c.name||'').toLowerCase().includes(typed)).slice(0, 8);
   if(matches.length===0) return '';
   return `<div class="name-suggest-list">${matches.map(c=>`<div class="name-suggest-item" onclick="selectPartySuggestion('${esc(c.id)}')">${esc(c.name)}${c.city?` <span style="color:var(--ink-soft);">(${esc(c.city)})</span>`:''}</div>`).join('')}</div>`;
 }
 function selectPartySuggestion(custId){
-  const match = knownCustomers.find(c => c.id === custId);
+  const match = partyResults.find(c => c.id === custId) || knownCustomers.find(c => c.id === custId);
   if(!match) return;
   nameSuggestOpen = false;
   custName = match.name;
@@ -1531,16 +2241,16 @@ function verifyBlockHtml(){
   // new-customer flow, which is the same place the old no-phone branch led.
   const hasPhone = pendingMatch && (pendingMatch.hasPhone !== false);
   return `<div class="verify-block">
-    <div style="font-weight:700;font-size:12.5px;margin-bottom:6px;">🔒 Confirm it's you</div>
-    <div style="font-size:12px;color:var(--ink-soft);margin-bottom:8px;">${hasPhone?`Enter the <b>last 4 digits</b> of the WhatsApp number on file for "${esc(pendingMatch.name)}".`:`No WhatsApp number is on file for "${esc(pendingMatch.name)}" — can't verify this match.`}</div>
+    <div style="font-weight:700;font-size:12.5px;margin-bottom:6px;">${ic('lock')} ${esc(t("Confirm it's you"))}</div>
+    <div style="font-size:12px;color:var(--ink-soft);margin-bottom:8px;">${hasPhone ? esc(t('Enter the last 4 digits of the WhatsApp number on file for "{name}".', { name: pendingMatch.name })) : esc(t('No WhatsApp number is on file for "{name}" — can\'t verify this match.', { name: pendingMatch.name }))}</div>
     ${hasPhone ? `
       <input id="verifyDigitsInput" type="tel" inputmode="numeric" maxlength="4" placeholder="••••" value="${esc(verifyDigits)}" ${verifying?'disabled':''} oninput="verifyDigits=this.value.replace(/\\D/g,'').slice(0,4);">
       ${verifyError ? `<div class="field-error" style="text-align:center;margin-top:6px;">${esc(verifyError)}</div>` : ''}
       <div style="display:flex;gap:8px;margin-top:10px;">
-        <button type="button" class="btn-edit-order" style="flex:1;" ${verifying?'disabled':''} onclick="cancelPartyVerify()">Not me</button>
-        <button type="button" class="btn-submit-final" style="flex:1;" ${verifying?'disabled':''} onclick="submitPartyVerify()">${verifying?'Checking…':'Verify'}</button>
+        <button type="button" class="btn-edit-order" style="flex:1;" ${verifying?'disabled':''} onclick="cancelPartyVerify()">${esc(t('Not me'))}</button>
+        <button type="button" class="btn-submit-final" style="flex:1;" ${verifying?'disabled':''} onclick="submitPartyVerify()">${esc(verifying ? t('Checking…') : t('Verify'))}</button>
       </div>
-    ` : `<button type="button" class="btn-edit-order" style="width:100%;" onclick="cancelPartyVerify()">Enter details as a new customer</button>`}
+    ` : `<button type="button" class="btn-edit-order" style="width:100%;" onclick="cancelPartyVerify()">${esc(t('Enter details as a new customer'))}</button>`}
   </div>`;
 }
 // BUG FIX (Round 10 audit): this used to compare verifyDigits against the
@@ -1560,7 +2270,7 @@ async function submitPartyVerify(){
     result = await fetchPublicVerifyCustomer(pendingMatch.id, verifyDigits);
   }catch(e){
     verifying = false;
-    verifyError = "Couldn't check that right now — check your connection and try again.";
+    verifyError = t("Couldn't check that right now — check your connection and try again.");
     render();
     return;
   }
@@ -1573,6 +2283,7 @@ async function submitPartyVerify(){
     custPhone = result.customer.phone || '';
     phoneMasked = true;
     partyLocked = true;
+    verifiedCust = { id: pendingMatch.id, last4: verifyDigits }; lastOrderMsg = ''; // ROUND 127 -- for "Fill my last order"
     pendingMatch = null;
     verifyDigits = '';
     verifyError = '';
@@ -1601,6 +2312,7 @@ function cancelPartyVerify(){
 }
 function clearPartyMatch(){
   partyLocked = false;
+  verifiedCust = null; lastOrderMsg = '';
   phoneMasked = false;
   custName = ''; custPhone = ''; custCity = ''; custAddress = ''; custGstin = '';
   render();
@@ -1611,6 +2323,7 @@ function updateMeta(el){
   if(el.id==='custName'){
     custName = el.value;
     nameSuggestOpen = custName.trim().length >= 4;
+    if(apiMode === 'new') schedulePartySearch(custName); // ROUND 127
     render();
     const input = document.getElementById('custName');
     if(input){ input.focus(); const v = input.value; input.value=''; input.value=v; input.setSelectionRange(v.length, v.length); }
@@ -1633,8 +2346,9 @@ function updateMeta(el){
 function resetAll(){
   CATALOG.forEach(cat => cat.items.forEach(it => { it.qty=''; it.cases=''; }));
   custName = ''; custPhone = ''; custCity = ''; custAddress = ''; custGstin = '';
-  custDate = new Date().toISOString().slice(0,10);
+  custDate = localDateKey(Date.now()); // ROUND 127 -- India's date (toISOString is UTC: yesterday before 5:30 am)
   phoneMasked = false;
+  verifiedCust = null; lastOrderMsg = '';
   partyLocked = false;
   nameSuggestOpen = false;
   pendingMatch = null;
@@ -1809,15 +2523,15 @@ function requestOrderLocation(){
   );
 }
 function locationStatusHtml(){
-  if(orderLocationSkipped) return `<div class="confirm-location skipped">📍 Submitting without location. <a href="#" id="undoSkipLocationLink">Share it instead?</a></div>`;
+  if(orderLocationSkipped) return `<div class="confirm-location skipped">${ic('pin')} ${esc(t('Submitting without location.'))} <a href="#" id="undoSkipLocationLink">${esc(t('Share it instead?'))}</a></div>`;
   // BUGFIX (same sweep): the 'pending' state used to have no skip option at
   // all -- a customer waiting on a slow/unanswered GPS prompt had to either
   // wait it out or abandon the order. Now offers "Continue without
   // location" immediately, same as the 'error' state does, instead of only
   // after LOCATION_REQUEST_TIMEOUT_MS forces an error state.
-  if(orderLocationStatus==='pending') return `<div class="confirm-location pending">📍 Getting your location…<br/><button type="button" id="skipLocationBtn" class="location-skip-btn">Continue without location</button></div>`;
-  if(orderLocationStatus==='success') return `<div class="confirm-location success">📍 Location confirmed ✓</div>`;
-  if(orderLocationStatus==='error') return `<div class="confirm-location error">⚠️ Couldn't get your location.<br/><button type="button" id="retryLocationBtn" class="location-retry-btn">Try again</button> <button type="button" id="skipLocationBtn" class="location-skip-btn">Continue without location</button></div>`;
+  if(orderLocationStatus==='pending') return `<div class="confirm-location pending">${ic('pin')} ${esc(t('Getting your location…'))}<br/><button type="button" id="skipLocationBtn" class="location-skip-btn">${esc(t('Continue without location'))}</button></div>`;
+  if(orderLocationStatus==='success') return `<div class="confirm-location success">${ic('pin')} ${esc(t('Location confirmed'))} ${ic('check')}</div>`;
+  if(orderLocationStatus==='error') return `<div class="confirm-location error">${ic('alert')} ${esc(t("Couldn't get your location."))}<br/><button type="button" id="retryLocationBtn" class="location-retry-btn">${esc(t('Try again'))}</button> <button type="button" id="skipLocationBtn" class="location-skip-btn">${esc(t('Continue without location'))}</button></div>`;
   return '';
 }
 function updateLocationStatusUI(){
@@ -1847,6 +2561,7 @@ function validateOrderForm(fields){
 }
 
 // Step 1: validate, then show the "review before sending" dialog.
+function tr(x, v){ return t(x, v); } // ROUND 127 -- openOrderConfirm has a local "t" (piece total)
 function openOrderConfirm(){
   const errs = validateOrderForm({ custName, custPhone, custCity });
   formErrors.custName = errs.custName;
@@ -1870,8 +2585,8 @@ function openOrderConfirm(){
       const cases = Number(it.cases)||0;
       const t = totalPcs(it);
       let breakdown = '';
-      if(cases>0) breakdown = ` (${cases} case${cases>1?'s':''} × ${it.caseSize}${qty>0?` + ${qty} pcs`:''})`;
-      rows.push(`<div class="confirm-item-row"><span class="confirm-item-name">${it.name} <span style="color:var(--ink-soft);font-weight:400;">${it.size}</span></span><span class="confirm-item-qty">${t} pcs${breakdown}</span></div>`);
+      if(cases>0) breakdown = ` (${cases} ${tr(cases>1?'cases':'case')} × ${it.caseSize}${qty>0?` + ${qty} ${tr('pcs')}`:''})`;
+      rows.push(`<div class="confirm-item-row"><span class="confirm-item-name">${esc(it.name)} <span style="color:var(--ink-soft);font-weight:400;">${esc(it.size)}</span></span><span class="confirm-item-qty">${t} ${tr('pcs')}${breakdown}</span></div>`);
     });
   });
 
@@ -1891,8 +2606,8 @@ function openOrderConfirm(){
   overlay.id = 'orderConfirmOverlay';
   overlay.innerHTML = `
     <div class="confirm-sheet">
-      <h2>Review your order</h2>
-      <p class="sub">Check everything below, then submit to the company.</p>
+      <h2>${esc(tr('Review your order'))}</h2>
+      <p class="sub">${esc(tr('Check everything below, then submit to the company.'))}</p>
       <!-- BUG FIX (Round 10 audit, self-XSS): these were interpolated as raw
            HTML content (not just an attribute) -- typing e.g. an img tag
            with an onerror attribute as the party name would render and
@@ -1903,11 +2618,11 @@ function openOrderConfirm(){
         Ph. ${esc(custPhone)} &nbsp;·&nbsp; ${esc(custDate)}<br>${esc(custCity)}${custCity && custAddress ? ', ' : ''}${esc(custAddress)}
       </div>
       <div class="confirm-items">${rows.join('')}</div>
-      <div class="confirm-total-row"><span>Total Pieces</span><span>${totalPieces} pcs · ${lineCount} items</span></div>
+      <div class="confirm-total-row"><span>${esc(tr('Total Pieces'))}</span><span>${totalPieces} ${esc(tr('pcs'))} · ${lineCount} ${esc(tr('items'))}</span></div>
       <div id="orderLocationStatus">${locationStatusHtml()}</div>
       <div class="confirm-actions">
-        <button type="button" class="btn-edit-order" id="editOrderBtn">‹ Edit order</button>
-        <button type="button" class="btn-submit-final" id="submitOrderFinalBtn" disabled>Submit order to company</button>
+        <button type="button" class="btn-edit-order" id="editOrderBtn">${esc(tr('‹ Edit order'))}</button>
+        <button type="button" class="btn-submit-final" id="submitOrderFinalBtn" disabled>${esc(tr('Submit order to company'))}</button>
       </div>
     </div>
   `;
@@ -1915,12 +2630,12 @@ function openOrderConfirm(){
   overlay.addEventListener('click', (e)=>{ if(e.target===overlay) closeOrderConfirm(); });
   document.getElementById('editOrderBtn').addEventListener('click', closeOrderConfirm);
   document.getElementById('submitOrderFinalBtn').addEventListener('click', async ()=>{
-    if(orderLocationStatus!=='success' && !orderLocationSkipped){ showAlert('Please allow location access, or choose "Continue without location".'); return; }
+    if(orderLocationStatus!=='success' && !orderLocationSkipped){ showAlert(t('Please allow location access, or choose "Continue without location".')); return; }
     const btn = document.getElementById('submitOrderFinalBtn');
     // BUG FIX (Round 10 audit): double-submit guard -- this button had none
     // at all, only a disabled=true with no matching early-return check.
     if(btn.disabled) return;
-    btn.disabled = true; btn.textContent = 'Submitting…';
+    btn.disabled = true; btn.textContent = t('Submitting…');
     // BUG FIX (Round 10 audit, "customer order form submit fail ho jaye to
     // bhi ✅ Order submitted hi dikhta hai"): finalizeSubmitOrder now
     // returns {ok, trackLink} instead of trackLink|null, so a genuine
@@ -1938,24 +2653,27 @@ function showOrderSuccess(trackLink){
   if(!overlay) return;
   overlay.querySelector('.confirm-sheet').innerHTML = `
     <div style="text-align:center;padding:10px 0 4px;">
-      <div style="font-size:38px;margin-bottom:10px;">✅</div>
-      <h2>Order submitted!</h2>
-      <p class="sub">We've received your order. WhatsApp should have opened with the details too.</p>
+      <div class="track-state-icon" style="margin-bottom:10px;color:var(--green);">${ic('checkc')}</div>
+      <h2>${esc(t('Order submitted!'))}</h2>
+      <p class="sub">${esc(t("We've received your order. WhatsApp should have opened with the details too."))}</p>
       ${trackLink ? `
-      <div style="background:var(--row-alt);border:1px solid var(--border);border-radius:12px;padding:14px;margin:16px 0;text-align:left;">
-        <div style="font-size:11px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:0.04em;margin-bottom:6px;font-weight:700;">Track your order</div>
-        <div style="font-size:12px;word-break:break-all;color:var(--green-dark);">${trackLink}</div>
+      <div style="background:var(--row-alt);border:1px solid var(--border);border-radius:12px;padding:14px;margin:16px 0;text-align:start;">
+        <div style="font-size:11px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:0.04em;margin-bottom:6px;font-weight:700;">${esc(t('Track your order'))}</div>
+        <div style="font-size:12px;word-break:break-all;color:var(--green-dark);direction:ltr;">${esc(trackLink)}</div>
       </div>
-      <button type="button" class="btn-submit-final" id="copyTrackLinkBtn" style="width:100%;margin-bottom:10px;">📋 Copy tracking link</button>
-      ` : `<p class="sub">We couldn't generate a tracking link right now, but your order was still submitted.</p>`}
-      <button type="button" class="btn-edit-order" id="closeSuccessBtn" style="width:100%;">Done</button>
+      <button type="button" class="share-btn" id="shareTrackLinkBtn">${waIcon} ${esc(t('Share the tracking link on WhatsApp'))}</button>
+      <button type="button" class="btn-submit-final" id="copyTrackLinkBtn" style="width:100%;margin-bottom:10px;">${ic('copy')} ${esc(t('Copy tracking link'))}</button>
+      ` : `<p class="sub">${esc(t("We couldn't generate a tracking link right now, but your order was still submitted."))}</p>`}
+      <button type="button" class="btn-edit-order" id="closeSuccessBtn" style="width:100%;">${esc(t('Done'))}</button>
     </div>
   `;
   const copyBtn = document.getElementById('copyTrackLinkBtn');
   if(copyBtn) copyBtn.addEventListener('click', async ()=>{
-    try{ await navigator.clipboard.writeText(trackLink); copyBtn.textContent = '✓ Copied'; }
-    catch(e){ prompt('Copy this tracking link:', trackLink); }
+    try{ await navigator.clipboard.writeText(trackLink); copyBtn.textContent = '✓ ' + t('Copied'); }
+    catch(e){ prompt(t('Copy this tracking link:'), trackLink); }
   });
+  const shareBtn = document.getElementById('shareTrackLinkBtn'); // ROUND 127
+  if(shareBtn) shareBtn.addEventListener('click', ()=>window.open('https://wa.me/?text=' + encodeURIComponent(t('Track my order with M A Products INDIA:') + ' ' + trackLink), '_blank'));
   document.getElementById('closeSuccessBtn').addEventListener('click', ()=>{
     closeOrderConfirm();
     resetAll(); // order sent to company — start fresh for the next one
@@ -1975,19 +2693,19 @@ function showOrderFailure(){
   if(!overlay) return;
   overlay.querySelector('.confirm-sheet').innerHTML = `
     <div style="text-align:center;padding:10px 0 4px;">
-      <div style="font-size:38px;margin-bottom:10px;">⚠️</div>
-      <h2>Order not submitted</h2>
+      <div class="track-state-icon" style="margin-bottom:10px;">${ic('alert')}</div>
+      <h2>${esc(t('Order not submitted'))}</h2>
       <p class="sub">${lastSubmitError && lastSubmitWasServerRejection
         ? esc(lastSubmitError)
-        : 'Something went wrong sending your order to the company (maybe a network issue).'} We opened WhatsApp with your order details as a backup — please make sure that message actually sends. Your order details are still here${lastSubmitWasServerRejection ? ', so you can fix the problem above and try again' : ', so you can try again'}.</p>
-      <button type="button" class="btn-submit-final" id="retrySubmitBtn" style="width:100%;">Try again</button>
-      <button type="button" class="btn-edit-order" id="editAfterFailBtn" style="width:100%;margin-top:8px;">‹ Edit order</button>
+        : esc(t('Something went wrong sending your order to the company (maybe a network issue).'))} ${esc(t('We opened WhatsApp with your order details as a backup — please make sure that message actually sends.'))} ${esc(t(lastSubmitWasServerRejection ? 'Your order details are still here, so you can fix the problem above and try again.' : 'Your order details are still here, so you can try again.'))}</p>
+      <button type="button" class="btn-submit-final" id="retrySubmitBtn" style="width:100%;">${esc(t('Try again'))}</button>
+      <button type="button" class="btn-edit-order" id="editAfterFailBtn" style="width:100%;margin-top:8px;">${esc(t('‹ Edit order'))}</button>
     </div>
   `;
   document.getElementById('retrySubmitBtn').addEventListener('click', async ()=>{
     const btn = document.getElementById('retrySubmitBtn');
     if(btn.disabled) return;
-    btn.disabled = true; btn.textContent = 'Submitting…';
+    btn.disabled = true; btn.textContent = t('Submitting…');
     const result = await finalizeSubmitOrder();
     if(result.ok) showOrderSuccess(result.trackLink);
     else showOrderFailure();
@@ -2081,17 +2799,11 @@ loadLiveCatalog().then(()=>render()); // then swaps in the real order form once 
 // to 15s instead of 5s is imperceptible to someone just checking on an
 // order, while it meaningfully cuts total request volume from every
 // visitor sitting on the page.
-setInterval(()=>{
-  if(pageMode === 'track'){
-    if(trackDirectId && trackDirectState === 'found'){
-      loadDirectTrackOrder(true);
-    } else if(Array.isArray(trackResults)){
-      searchOrdersByPhone(true);
-    }
-  } else if(pageMode === 'order'){
-    refreshLiveCatalogSilent();
-  }
-}, 15000);
+// ROUND 127 -- was every 15 s for everything, even with the phone in a pocket. Now:
+// the catalog every 5 min, an open tracking link every minute, a number search
+// every 3 min -- and only while this page is actually on screen.
+setInterval(pollTick, 15000);
+document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState === 'visible') pollTick(); });
 </script>
 </body>
 </html>
