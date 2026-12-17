@@ -1,0 +1,4 @@
+# GitHub Pages: keep these repo-only files off the live site (order.maproductsindia.com).
+exclude:
+  - CLAUDE.md
+  - reference-functions-form.js

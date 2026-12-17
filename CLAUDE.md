@@ -1,0 +1,49 @@
+# Order form — handover (order.maproductsindia.com)
+
+Owner: Adeel (M A Products INDIA). This site is the **public order form**. Customers and sales staff use it to place orders, and it also has order tracking and a document check at `/verify`.
+It is a single `index.html`. Its build id is `const FORM_BUILD = "2026-12-17-round131"`. Bump it on every change and add a short `// ROUND x` note.
+**The current build is round131** (live; the repo's `index.html` is the source of truth). GitHub `adeel1030/order`, branch **`firebase`**.
+Pushing makes it live, so **ask "push kar doon?" and wait for a yes before every push.**
+**Keep this file current (owner's standing rule):** after every big change, update `CLAUDE.md` in BOTH repos (`op` and `order`) in the same push: build id, what changed (section 3), open ideas (section 4).
+This repo is served as the website. `_config.yml` keeps `CLAUDE.md` and `reference-functions-form.js` off the site (Jekyll `exclude`). Keep it, and add any new non-site file to its list.
+
+## 1. Working with the owner
+The same rules as the staff app (`op` repo CLAUDE.md):
+- Reply in Hinglish, short.
+- Write "M A Products INDIA" in full.
+- Plan first and show screenshots.
+- Nothing may break.
+- Keep reads low.
+- Never type passwords or tokens.
+- Never commit secrets.
+- Keep his email private.
+
+## 2. How it talks to Firebase
+The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in project `oms-m-a-products-india`, region `asia-south2` (`https://asia-south2-oms-m-a-products-india.cloudfunctions.net/<name>`).
+- **New endpoints** (code in `oms-verify/functions/form.js` on the owner's PC; a read-only copy is in this repo as `reference-functions-form.js`; the live code is on the PC, edit there):
+  - `formCatalog`: catalog + stock.
+  - `formParty`: party search.
+  - `formTrack`: order tracking, including OMS's estimated dispatch day `etaDay` and the planned day.
+  - `formLastOrder`.
+  - `verifyPublic`: document check.
+
+  These functions cache data in memory (catalog 2 min, customers 5 min, stock 1 min), so many visitors cost about as much as one.
+- **Old endpoints** (the source is not on the owner's PC; do not try to change them):
+  - The form falls back to `publicGetCatalog` and `publicTrackOrder` if the new ones fail.
+  - Order **submit**, party verify and visit logs still use `publicSubmitOrder`, `publicVerifyCustomer` and `publicLogVisit`.
+- Functions and rules are deployed by the owner from `Desktop\OMS\oms-verify\`. If a change needs the functions changed, write the exact code and tell him. He runs `firebase deploy --only functions` himself.
+
+## 3. Recent changes
+- **ROUND 130:** tracking shows OMS's expected dispatch day (`etaDay`, written by the admin's phone in the staff app; it is ignored when older than 36 h).
+- **ROUND 131:** the planned dispatch day shows under the expected one.
+- **17/12/2026:** handover files added to the repo (`CLAUDE.md`, `reference-functions-form.js`, `_config.yml`). The form itself is unchanged (round131). Staff app went to preview179 the same day.
+
+## 4. Open idea
+- Date format to match the staff app: `DD/MM/YYYY (Ddd)` and time `hh:mm AM/PM` (offered, not done).
+
+## 5. Testing
+There is no test kit for the form yet. For any change:
+- Open the file with Playwright.
+- Stub the Cloud Function URLs (`page.route('**/cloudfunctions.net/**', …)`) with sample JSON.
+- Check the order, track and verify screens on phone width (390 px) and desktop.
+- Confirm there are no page errors.
