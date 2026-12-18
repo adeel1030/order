@@ -42,6 +42,7 @@ The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in
 - **18/12/2026:** staff app preview182 (plan edit + approval of the next day's plan by 7 PM; approved days stay fixed, new orders fill the time left). Order form unchanged.
 - **18/12/2026:** staff app preview183 (plan: filling in pieces, packing in cases + pieces, packing waits for filling; raw oil in cans). Order form unchanged; tracking `etaDay` is calculated the same way.
 - **18/12/2026:** staff app preview184 (TV only: whole order on one card, plan in Filling / Packing boxes from the top, new tiles). Order form unchanged.
+- **18/12/2026:** staff app preview185 (opens on older Android TV browsers: ES2018 only, polyfills, a message instead of a white screen). Order form unchanged.
 
 ## 4. Open idea
 - Date format to match the staff app: `DD/MM/YYYY (Ddd)` and time `hh:mm AM/PM` (offered, not done).
