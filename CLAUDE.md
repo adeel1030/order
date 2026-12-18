@@ -45,6 +45,7 @@ The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in
 - **18/12/2026:** staff app preview185 (opens on older Android TV browsers: ES2018 only, polyfills, a message instead of a white screen). Order form unchanged.
 - **18/12/2026:** staff app preview186 (old TV browser layout fixed; one TV login on 3 screens, admin can change it; TV login skips "Tap to Continue"). Order form unchanged.
 - **18/12/2026:** staff app preview187 (TV: light motion on a slow / old TV with an admin Auto / Smooth / Light setting; the message is a card near the top; time + buttons at the top right). Order form unchanged.
+- **18/12/2026:** staff app preview188 (production plan follows today's attendance: fewer people = slower today, a machine with no operator stops for the day). Order form unchanged; its tracking `etaDay` follows the new plan.
 
 ## 4. Open idea
 - Date format to match the staff app: `DD/MM/YYYY (Ddd)` and time `hh:mm AM/PM` (offered, not done).
