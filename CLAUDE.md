@@ -39,6 +39,7 @@ The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in
 - **17/12/2026:** handover files added to the repo (`CLAUDE.md`, `reference-functions-form.js`, `_config.yml`). The form itself is unchanged (round131). Staff app went to preview179 the same day.
 - **18/12/2026:** staff app preview180 (What's new shows versions and every change since the last update). Order form unchanged.
 - **18/12/2026:** staff app preview181 (production plan: bulk batches for low stock, fast / slow sellers from 30-day sales, crews and machine days, changeover). Order form unchanged. Its tracking `etaDay` still comes from the staff app's plan, so the dates it shows follow the new plan.
+- **18/12/2026:** staff app preview182 (plan edit + approval of the next day's plan by 7 PM; approved days stay fixed, new orders fill the time left). Order form unchanged.
 
 ## 4. Open idea
 - Date format to match the staff app: `DD/MM/YYYY (Ddd)` and time `hh:mm AM/PM` (offered, not done).
