@@ -50,9 +50,10 @@ The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in
 - **19/12/2026:** staff app preview190 (plan: work factor learned from plan vs done; changeover 10 min size / 30 min oil, one oil together). Order form unchanged; tracking `etaDay` follows the plan.
 - **19/12/2026:** staff app preview191 (plan: transport time, default 7 PM: today's dispatch not packed by then moves to the next working day; "May be late" list; a new order shows its day if accepted now). Order form unchanged; tracking `etaDay` follows the plan (an order that misses today's transport shows the next working day).
 - **19/12/2026:** staff app preview192 (plan: "Why?" on every row, Min stock suggestions from 30-day sales, Weekly scorecard). Order form unchanged.
+- **19/12/2026:** staff app preview193 (Tally bills: "Send for bill" on an accepted order and an automatic send at Ready to dispatch; new Cloud Function `billPull` on the owner's PC, deployed with `BILL-DEPLOY.bat`; orders rule allows `billWant`, `billSent`, `billPay`). Order form unchanged.
 
 ## 4. Open idea
-- **Next in the staff app (agreed 18/12/2026, not built):** OMS sends party + items to the office (PDF) software for Tally bills (by hand from acceptance, automatically at Ready to dispatch) through a new Cloud Function `billPull` with the verification sync key. Details in the `op` CLAUDE.md section 6. The order form is not affected.
+- **Staff app Tally bills (built in preview193, ROUND 168):** OMS sends party + items to the office (PDF) software (by hand from acceptance, automatically at Ready to dispatch) through Cloud Function `billPull` with the verification sync key. Details in the `op` CLAUDE.md. The order form is not affected.
 - Date format to match the staff app: `DD/MM/YYYY (Ddd)` and time `hh:mm AM/PM` (offered, not done).
 
 ## 5. Testing
