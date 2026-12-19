@@ -59,6 +59,8 @@ module.exports = function makeFormFunctions(db){
   const dayKey = v=>/^\d{4}-\d{2}-\d{2}$/.test(String(v || '')) ? String(v) : null;
   // ROUND 130 -- the estimated dispatch day the admin's OMS keeps on the order (only while fresh)
   const etaOf = o=>(dayKey(o.etaDay) && (Date.now() - (Number(o.etaAt) || 0)) < ETA_FRESH_MS) ? o.etaDay : null;
+  // ROUND 170 -- the GST bill number, once the office software has made it (billPull "billed"). Never the challan.
+  const gstOf = o=>{ const g = o && o.billDone && o.billDone.gst; return (g && g.no) ? { no: str(g.no, 60), at: num(Number(g.at)) } : null; };
 
   // ---- data (cached) ----
   const loadCatalog = ()=>cached('catalog', CATALOG_TTL_MS, async ()=>{
@@ -94,13 +96,14 @@ module.exports = function makeFormFunctions(db){
       dispatchedAt: num(o.dispatchedAt), processedAt: num(o.processedAt),
       dispatchOn: dayKey(o.dispatchOn),
       etaDay: etaOf(o), // ROUND 130
+      gstBill: gstOf(o), // ROUND 170
     };
   }
   function orderSummary(o){
     return { orderNumber: str(o.orderNumber, 40) || null, status: str(o.status, 20) || 'pending', createdAt: num(o.createdAt),
       customerName: str(o.customerName, 120), transportName: str(o.transportName, 120) || null,
       dispatchedAt: num(o.dispatchedAt), processedAt: num(o.processedAt),
-      dispatchOn: dayKey(o.dispatchOn), etaDay: etaOf(o) };
+      dispatchOn: dayKey(o.dispatchOn), etaDay: etaOf(o), gstBill: gstOf(o) };
   }
 
   const fns = {};

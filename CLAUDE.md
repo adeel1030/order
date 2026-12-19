@@ -1,8 +1,8 @@
 # Order form — handover (order.maproductsindia.com)
 
 Owner: Adeel (M A Products INDIA). This site is the **public order form**. Customers and sales staff use it to place orders, and it also has order tracking and a document check at `/verify`.
-It is a single `index.html`. Its build id is `const FORM_BUILD = "2026-12-19-round132"`. Bump it on every change and add a short `// ROUND x` note.
-**The current build is round132** (live; the repo's `index.html` is the source of truth). GitHub `adeel1030/order`, branch **`firebase`**.
+It is a single `index.html`. Its build id is `const FORM_BUILD = "2026-12-19-round133"`. Bump it on every change and add a short `// ROUND x` note.
+**The current build is round133** (live; the repo's `index.html` is the source of truth). GitHub `adeel1030/order`, branch **`firebase`**.
 Pushing makes it live, so **ask "push kar doon?" and wait for a yes before every push.**
 **Keep this file current (owner's standing rule):** after every big change, update `CLAUDE.md` in BOTH repos (`op` and `order`) in the same push: build id, what changed (section 3), open ideas (section 4).
 This repo is served as the website. `_config.yml` keeps `CLAUDE.md` and `reference-functions-form.js` off the site (Jekyll `exclude`). Keep it, and add any new non-site file to its list.
@@ -23,7 +23,7 @@ The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in
 - **New endpoints** (code in `oms-verify/functions/form.js` on the owner's PC; a read-only copy is in this repo as `reference-functions-form.js`; the live code is on the PC, edit there):
   - `formCatalog`: catalog + stock.
   - `formParty`: party search.
-  - `formTrack`: order tracking, including OMS's estimated dispatch day `etaDay` and the planned day.
+  - `formTrack`: order tracking, including OMS's estimated dispatch day `etaDay`, the planned day and (ROUND 170 in `form.js`) `gstBill` {no, at} = `billDone.gst` once the office software has made the GST bill (never the challan).
   - `formLastOrder`.
   - `verifyPublic`: document check.
 
@@ -37,6 +37,7 @@ The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in
 - **ROUND 130:** tracking shows OMS's expected dispatch day (`etaDay`, written by the admin's phone in the staff app; it is ignored when older than 36 h).
 - **ROUND 131:** the planned dispatch day shows under the expected one.
 - **ROUND 132 (19/12/2026):** "Share this tracking page" sent the link twice on WhatsApp (`shareTrackLink` passed it in `text` AND as `url`; WhatsApp joins them). Now only in `text`.
+- **ROUND 133 (19/12/2026):** once the GST bill is made (Tally bills, `billPull` "billed" type gst), the tracking page shows "🧾 GST Bill: <no> · DD/MM/YYYY (Ddd)" under the status (`gstBillHtml`, `.bill-box`, also small on the phone-number list; hidden for rejected orders; the challan is never shown). Data from `formTrack` `gstBill` (`form.js` `gstOf`, 0 extra reads); the owner deploys it with `oms-verify\TRACK-DEPLOY.bat` (backup in `_purani-files\oms-verify-backup-2026-12-19-before-gstTrack`). Until then nothing extra shows.
 - **17/12/2026:** handover files added to the repo (`CLAUDE.md`, `reference-functions-form.js`, `_config.yml`). The form itself is unchanged (round131). Staff app went to preview179 the same day.
 - **18/12/2026:** staff app preview180 (What's new shows versions and every change since the last update). Order form unchanged.
 - **18/12/2026:** staff app preview181 (production plan: bulk batches for low stock, fast / slow sellers from 30-day sales, crews and machine days, changeover). Order form unchanged. Its tracking `etaDay` still comes from the staff app's plan, so the dates it shows follow the new plan.
