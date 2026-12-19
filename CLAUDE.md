@@ -1,8 +1,8 @@
 # Order form — handover (order.maproductsindia.com)
 
 Owner: Adeel (M A Products INDIA). This site is the **public order form**. Customers and sales staff use it to place orders, and it also has order tracking and a document check at `/verify`.
-It is a single `index.html`. Its build id is `const FORM_BUILD = "2026-12-17-round131"`. Bump it on every change and add a short `// ROUND x` note.
-**The current build is round131** (live; the repo's `index.html` is the source of truth). GitHub `adeel1030/order`, branch **`firebase`**.
+It is a single `index.html`. Its build id is `const FORM_BUILD = "2026-12-19-round132"`. Bump it on every change and add a short `// ROUND x` note.
+**The current build is round132** (live; the repo's `index.html` is the source of truth). GitHub `adeel1030/order`, branch **`firebase`**.
 Pushing makes it live, so **ask "push kar doon?" and wait for a yes before every push.**
 **Keep this file current (owner's standing rule):** after every big change, update `CLAUDE.md` in BOTH repos (`op` and `order`) in the same push: build id, what changed (section 3), open ideas (section 4).
 This repo is served as the website. `_config.yml` keeps `CLAUDE.md` and `reference-functions-form.js` off the site (Jekyll `exclude`). Keep it, and add any new non-site file to its list.
@@ -36,6 +36,7 @@ The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in
 ## 3. Recent changes
 - **ROUND 130:** tracking shows OMS's expected dispatch day (`etaDay`, written by the admin's phone in the staff app; it is ignored when older than 36 h).
 - **ROUND 131:** the planned dispatch day shows under the expected one.
+- **ROUND 132 (19/12/2026):** "Share this tracking page" sent the link twice on WhatsApp (`shareTrackLink` passed it in `text` AND as `url`; WhatsApp joins them). Now only in `text`.
 - **17/12/2026:** handover files added to the repo (`CLAUDE.md`, `reference-functions-form.js`, `_config.yml`). The form itself is unchanged (round131). Staff app went to preview179 the same day.
 - **18/12/2026:** staff app preview180 (What's new shows versions and every change since the last update). Order form unchanged.
 - **18/12/2026:** staff app preview181 (production plan: bulk batches for low stock, fast / slow sellers from 30-day sales, crews and machine days, changeover). Order form unchanged. Its tracking `etaDay` still comes from the staff app's plan, so the dates it shows follow the new plan.
