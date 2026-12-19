@@ -46,6 +46,7 @@ The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in
 - **18/12/2026:** staff app preview186 (old TV browser layout fixed; one TV login on 3 screens, admin can change it; TV login skips "Tap to Continue"). Order form unchanged.
 - **18/12/2026:** staff app preview187 (TV: light motion on a slow / old TV with an admin Auto / Smooth / Light setting; the message is a card near the top; time + buttons at the top right). Order form unchanged.
 - **18/12/2026:** staff app preview188 (production plan follows today's attendance: fewer people = slower today, a machine with no operator stops for the day). Order form unchanged; its tracking `etaDay` follows the new plan.
+- **19/12/2026:** staff app preview189 (plan: an approved day never runs past the shift, the rest moves to the next day; oil Buy only for accepted orders; steadier learned speeds). Order form unchanged; its tracking `etaDay` follows the plan.
 
 ## 4. Open idea
 - **Next in the staff app (agreed 18/12/2026, not built):** OMS sends party + items to the office (PDF) software for Tally bills (by hand from acceptance, automatically at Ready to dispatch) through a new Cloud Function `billPull` with the verification sync key. Details in the `op` CLAUDE.md section 6. The order form is not affected.
