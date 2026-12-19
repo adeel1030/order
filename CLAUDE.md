@@ -54,6 +54,7 @@ The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in
 - **19/12/2026:** staff app preview192 (plan: "Why?" on every row, Min stock suggestions from 30-day sales, Weekly scorecard). Order form unchanged.
 - **19/12/2026:** staff app preview193 (Tally bills: "Send for bill" on an accepted order and an automatic send at Ready to dispatch; new Cloud Function `billPull` on the owner's PC, deployed with `BILL-DEPLOY.bat`; orders rule allows `billWant`, `billSent`, `billPay`). Order form unchanged.
 - **19/12/2026:** staff app preview194 (Tally bills: the auto send at Ready to dispatch goes in the same write as the packing, fewer reads). Order form unchanged.
+- **19/12/2026:** staff app preview195 (orders book in one click in Daily Work, no billing checklist; the factory TV checks for a new version every 2 min). Order form unchanged (round133).
 
 ## 4. Open idea
 - **Staff app Tally bills (built in preview193, ROUND 168):** OMS sends party + items to the office (PDF) software (by hand from acceptance, automatically at Ready to dispatch) through Cloud Function `billPull` with the verification sync key. Details in the `op` CLAUDE.md. The order form is not affected.
