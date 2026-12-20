@@ -57,6 +57,7 @@ The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in
 - **19/12/2026:** staff app preview195 (orders book in one click in Daily Work, no billing checklist; the factory TV checks for a new version every 2 min). Order form unchanged (round133).
 - **19/12/2026:** staff app preview196 (a booked order that is edited is unbooked and its changes are highlighted until it is booked again; the order card shows an approximate value until the bill is made, then the bill total; `billPull` `billed` takes `total`, rules: `bookWas`, deployed by the owner with `BILL-TOTAL-DEPLOY.bat`). Order form unchanged (round133).
 - **19/12/2026:** staff app preview197 (production plan: one item on one line a day, never twice on the same day). Order form unchanged; its tracking `etaDay` follows the plan.
+- **20/12/2026:** staff app preview198 (batch numbers "045 / Dec 2026" go on every packing entry by themselves; orders show each item's batch once Ready to dispatch; the bill data for the office software carries the batch). Order form unchanged (round133).
 
 ## 4. Open idea
 - **Staff app Tally bills (built in preview193, ROUND 168):** OMS sends party + items to the office (PDF) software (by hand from acceptance, automatically at Ready to dispatch) through Cloud Function `billPull` with the verification sync key. Details in the `op` CLAUDE.md. The order form is not affected.
