@@ -62,6 +62,7 @@ The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in
 - **20/12/2026:** staff app preview200 (Challan first, GST bill only after Ready to Dispatch: at Ready to Dispatch the office software is told it can make the GST bill; `billPull` on the owner's PC sends `status` / `gstReady`, refuses an early GST bill and books the order on the Challan; deployed by the owner 21/12/2026 with `BATCH-GST-DEPLOY.bat`). Order form unchanged (round133); tracking still shows the GST bill number once it is made.
 - **21/12/2026:** staff app preview201 ("Send for bill" again is for the admin only; the first send stays for everyone who may move the order). Order form unchanged (round133).
 - **21/12/2026:** staff app preview202 (TV: new "Balanced" animations for a PC without a graphics card; Auto picks it by itself). Order form unchanged (round133).
+- **21/12/2026:** staff app preview203 (TV message in the middle with the big moving line; emojis show as small pictures on the Windows 7 TV PC). Order form unchanged (round133).
 
 ## 4. Open idea
 - **Staff app Tally bills (built in preview193, ROUND 168):** OMS sends party + items to the office (PDF) software (by hand from acceptance, automatically at Ready to dispatch) through Cloud Function `billPull` with the verification sync key. Details in the `op` CLAUDE.md. The order form is not affected.
