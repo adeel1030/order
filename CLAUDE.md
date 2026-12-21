@@ -31,7 +31,7 @@ The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in
 - **Old endpoints** (the source is not on the owner's PC; do not try to change them):
   - The form falls back to `publicGetCatalog` and `publicTrackOrder` if the new ones fail.
   - Order **submit**, party verify and visit logs still use `publicSubmitOrder`, `publicVerifyCustomer` and `publicLogVisit`.
-- Functions and rules are deployed by the owner from `D:\OMS\oms-verify\` (was `Desktop\OMS` until 21/12/2026). If a change needs the functions changed, write the exact code and tell him. He runs `firebase deploy --only functions` himself.
+- Functions and rules are deployed by the owner from `D:\OMS\OMS User Files\oms-verify\` (was `Desktop\OMS` until 21/12/2026; every file for the owner goes in `D:\OMS\OMS User Files\`). If a change needs the functions changed, write the exact code and tell him. He runs `firebase deploy --only functions` himself.
 
 ## 3. Recent changes
 - **ROUND 130:** tracking shows OMS's expected dispatch day (`etaDay`, written by the admin's phone in the staff app; it is ignored when older than 36 h).
