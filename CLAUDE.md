@@ -64,6 +64,7 @@ The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in
 - **21/12/2026:** staff app preview202 (TV: new "Balanced" animations for a PC without a graphics card; Auto picks it by itself). Order form unchanged (round133).
 - **21/12/2026:** staff app preview203 (TV message in the middle with the big moving line; emojis show as small pictures on the Windows 7 TV PC). Order form unchanged (round133).
 - **21/12/2026:** staff app preview204 (Filling / Packing entries close at once on a slow network and say "saved on this phone, do not enter it again"; Save buttons show "Saving…"; no double entries). Order form unchanged (round133).
+- **21/12/2026:** staff app preview205 (Office Pro copy: the office software can keep a read-only copy of orders, parties and products and check stock; new Cloud Functions `officeMirror` / `mirrorNewKey` + triggers, rules add `mirrorLog`, deployed by the owner with `MIRROR-DEPLOY.bat`). Order form unchanged (round133).
 
 ## 4. Open idea
 - **Staff app Tally bills (built in preview193, ROUND 168):** OMS sends party + items to the office (PDF) software (by hand from acceptance, automatically at Ready to dispatch) through Cloud Function `billPull` with the verification sync key. Details in the `op` CLAUDE.md. The order form is not affected.
