@@ -76,6 +76,7 @@ The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in
 - **23/12/2026:** staff app preview213 (Catalog window: Close and ✕ work again after typing in its search). Order form unchanged (round134).
 - **23/12/2026:** staff app preview214 (order edit: its stock change and the order save together in one transaction, and a stock change can never be sent twice — the Stock Log's "unexplained" rows; Stock Log shows the minus sign). Order form unchanged (round134).
 - **23/12/2026:** staff app preview215 (production plan: orders first; stock is made only in the time the open orders leave). Order form unchanged (round134); its tracking `etaDay` follows the plan, so days can come sooner.
+- **23/12/2026:** staff app preview216 (production plan: the admin can edit the packing list too: pieces, order, take off, add). Order form unchanged (round134); its tracking `etaDay` follows the plan.
 
 ## 4. Open idea
 - **Staff app Tally bills (built in preview193, ROUND 168):** OMS sends party + items to the office (PDF) software (by hand from acceptance, automatically at Ready to dispatch) through Cloud Function `billPull` with the verification sync key. Details in the `op` CLAUDE.md. The order form is not affected.
