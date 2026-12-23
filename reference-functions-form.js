@@ -66,7 +66,8 @@ module.exports = function makeFormFunctions(db){
   const loadCatalog = ()=>cached('catalog', CATALOG_TTL_MS, async ()=>{
     const s = await db.collection('catalogItems').get();
     return s.docs.map(d=>{ const x = d.data() || {};
-      return { key: str(x.key || d.id, 160), name: str(x.name, 120), size: str(x.size, 40), mrp: num(Number(x.mrp)) ?? 0, cat: str(x.cat, 80), caseSize: num(Number(x.caseSize)) || null };
+      return { key: str(x.key || d.id, 160), name: str(x.name, 120), size: str(x.size, 40), mrp: num(Number(x.mrp)) ?? 0, cat: str(x.cat, 80), caseSize: num(Number(x.caseSize)) || null,
+        hide: x.webHide === true }; // ROUND 186 -- an OMS-only item (Catalog: "Don't show on the order website")
     }).filter(x=>x.name && x.size);
   });
   const loadCustomers = ()=>cached('customers', CUSTOMERS_TTL_MS, async ()=>{
@@ -111,7 +112,9 @@ module.exports = function makeFormFunctions(db){
   // Catalog for the form. No customer list any more (names are searched on the server: formParty).
   fns.formCatalog = onRequest({ cors:true }, async (req, res)=>{
     if(!guard(res, req, 'cat', 60)) return;
-    try{ res.status(200).json({ data:{ catalogItems: await loadCatalog() }, at: Date.now() }); }
+    // ROUND 186 -- OMS-only items never leave the server
+    try{ const items = (await loadCatalog()).filter(x=>!x.hide).map(x=>({ key:x.key, name:x.name, size:x.size, mrp:x.mrp, cat:x.cat, caseSize:x.caseSize }));
+      res.status(200).json({ data:{ catalogItems: items }, at: Date.now() }); }
     catch(e){ console.error('formCatalog', e); res.status(500).json({ error:'Could not load the catalog' }); }
   });
 
@@ -182,8 +185,10 @@ module.exports = function makeFormFunctions(db){
       const last = s.docs.map(d=>d.data()).filter(o=>o.status !== 'rejected' && Array.isArray(o.items) && o.items.some(i=>!i.cancelled))
         .sort((a,b)=>(b.createdAt || 0) - (a.createdAt || 0))[0];
       if(!last){ res.status(200).json({ ok:true, order:null }); return; }
+      // ROUND 186 -- OMS-only items (not on the website) are left out of "Fill my last order"
+      let hid = new Set(); try{ hid = new Set((await loadCatalog()).filter(x=>x.hide).map(x=>x.key)); }catch(e){}
       res.status(200).json({ ok:true, order:{ createdAt: num(last.createdAt), orderNumber: str(last.orderNumber, 40) || null,
-        items: last.items.filter(i=>!i.cancelled).map(i=>({ key: str(i.key, 160), name: str(i.name, 120), size: str(i.size, 40), qty: num(Number(i.qty)) || 0 })) } });
+        items: last.items.filter(i=>!i.cancelled && !hid.has(str(i.key, 160))).map(i=>({ key: str(i.key, 160), name: str(i.name, 120), size: str(i.size, 40), qty: num(Number(i.qty)) || 0 })) } });
     }catch(e){ console.error('formLastOrder', e); res.status(500).json({ error:'Could not load right now' }); }
   });
 

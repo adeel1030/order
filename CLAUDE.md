@@ -1,8 +1,8 @@
 # Order form — handover (order.maproductsindia.com)
 
 Owner: Adeel (M A Products INDIA). This site is the **public order form**. Customers and sales staff use it to place orders, and it also has order tracking and a document check at `/verify`.
-It is a single `index.html`. Its build id is `const FORM_BUILD = "2026-12-19-round133"`. Bump it on every change and add a short `// ROUND x` note.
-**The current build is round133** (live; the repo's `index.html` is the source of truth). GitHub `adeel1030/order`, branch **`firebase`**.
+It is a single `index.html`. Its build id is `const FORM_BUILD = "2026-12-23-round134"`. Bump it on every change and add a short `// ROUND x` note.
+**The current build is round134** (live; the repo's `index.html` is the source of truth). GitHub `adeel1030/order`, branch **`firebase`**.
 Pushing makes it live, so **ask "push kar doon?" and wait for a yes before every push.**
 **Keep this file current (owner's standing rule):** after every big change, update `CLAUDE.md` in BOTH repos (`op` and `order`) in the same push: build id, what changed (section 3), open ideas (section 4).
 This repo is served as the website. `_config.yml` keeps `CLAUDE.md` and `reference-functions-form.js` off the site (Jekyll `exclude`). Keep it, and add any new non-site file to its list.
@@ -21,7 +21,7 @@ The same rules as the staff app (`op` repo CLAUDE.md):
 ## 2. How it talks to Firebase
 The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in project `oms-m-a-products-india`, region `asia-south2` (`https://asia-south2-oms-m-a-products-india.cloudfunctions.net/<name>`).
 - **New endpoints** (code in `oms-verify/functions/form.js` on the owner's PC; a read-only copy is in this repo as `reference-functions-form.js`; the live code is on the PC, edit there):
-  - `formCatalog`: catalog + stock.
+  - `formCatalog`: catalog + stock. ROUND 134: leaves out items marked `webHide` in OMS ("Don't show on the order website"); `formLastOrder` skips them too.
   - `formParty`: party search.
   - `formTrack`: order tracking, including OMS's estimated dispatch day `etaDay`, the planned day and (ROUND 170 in `form.js`) `gstBill` {no, at} = `billDone.gst` once the office software has made the GST bill (never the challan).
   - `formLastOrder`.
@@ -71,6 +71,7 @@ The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in
 - **23/12/2026:** staff app preview208 (an order deleted on another device leaves the screen with a short note instead of a red "Save failed (orders)"). Order form unchanged (round133).
 - **23/12/2026:** staff app preview209 (an order sent for bill counts as booked in Daily Work; after an edit "Send for bill again" is enough, no Rebook). Order form unchanged (round133).
 - **23/12/2026:** staff app preview210 (factory TV: an order whose GST invoice is made shows "GST Invoice: <no>" in green under the order). Order form unchanged (round133).
+- **ROUND 134 (23/12/2026) + staff app preview211:** items the admin ticks "Don't show on the order website" in OMS (`catalogItems.webHide`) are never listed here: `formCatalog` leaves them out, `formLastOrder` skips them (`form.js` on the owner's PC, reference copy `reference-functions-form.js`, deployed by the owner with `oms-verify\FORM-HIDE-DEPLOY.bat`), and the form drops them itself too (`groupFlatCatalogItems`, so the old `publicGetCatalog` fallback cannot show them). Tracking still shows them on the customer's own order. Staff app preview211 also: the TV update window counts down 10 s.
 
 ## 4. Open idea
 - **Staff app Tally bills (built in preview193, ROUND 168):** OMS sends party + items to the office (PDF) software (by hand from acceptance, automatically at Ready to dispatch) through Cloud Function `billPull` with the verification sync key. Details in the `op` CLAUDE.md. The order form is not affected.
