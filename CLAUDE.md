@@ -68,6 +68,7 @@ The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in
 - **21/12/2026:** staff app preview206 (pressing Enter in an entry never reloads the page; the update window waits until the entry is saved). Order form unchanged (round133).
 - **21/12/2026:** staff app preview207 (Tally: Filling / Packing: with the new switch on, Book in Daily Work sends filling / packing entries to Office Pro, which makes the Tally Stock Journal after the owner's approval; new Cloud Function `workPull` + activityLog rules, deployed by the owner with `WORK-DEPLOY.bat`). Order form unchanged (round133).
 - **21/12/2026:** `workPull` deployed by the owner (`WORK-DEPLOY.bat`); staff app unchanged (preview207). Order form unchanged (round133).
+- **23/12/2026:** staff app preview208 (an order deleted on another device leaves the screen with a short note instead of a red "Save failed (orders)"). Order form unchanged (round133).
 
 ## 4. Open idea
 - **Staff app Tally bills (built in preview193, ROUND 168):** OMS sends party + items to the office (PDF) software (by hand from acceptance, automatically at Ready to dispatch) through Cloud Function `billPull` with the verification sync key. Details in the `op` CLAUDE.md. The order form is not affected.
