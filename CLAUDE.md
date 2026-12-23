@@ -70,6 +70,7 @@ The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in
 - **21/12/2026:** `workPull` deployed by the owner (`WORK-DEPLOY.bat`); staff app unchanged (preview207). Order form unchanged (round133).
 - **23/12/2026:** staff app preview208 (an order deleted on another device leaves the screen with a short note instead of a red "Save failed (orders)"). Order form unchanged (round133).
 - **23/12/2026:** staff app preview209 (an order sent for bill counts as booked in Daily Work; after an edit "Send for bill again" is enough, no Rebook). Order form unchanged (round133).
+- **23/12/2026:** staff app preview210 (factory TV: an order whose GST invoice is made shows "GST Invoice: <no>" in green under the order). Order form unchanged (round133).
 
 ## 4. Open idea
 - **Staff app Tally bills (built in preview193, ROUND 168):** OMS sends party + items to the office (PDF) software (by hand from acceptance, automatically at Ready to dispatch) through Cloud Function `billPull` with the verification sync key. Details in the `op` CLAUDE.md. The order form is not affected.
