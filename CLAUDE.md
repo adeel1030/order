@@ -83,6 +83,7 @@ The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in
 - **24/12/2026:** staff app preview220 (factory TV, Classic design: clock and date at the far right, then LIVE, then the buttons). Order form unchanged (round134).
 - **24/12/2026:** staff app preview221 (order cards: one thin, even line between the items). Order form unchanged (round134).
 - **25/12/2026:** staff app preview222 (order cards: a dispatched order shows its transport once, the one the goods went by). Order form unchanged (round134).
+- **25/12/2026:** staff app preview223 (factory TV: a third design "Zaitoon Bagh", an additional one; the default stays; the TV is lighter on an old PC). Order form unchanged (round134).
 
 ## 4. Open idea
 - **Staff app Tally bills (built in preview193, ROUND 168):** OMS sends party + items to the office (PDF) software (by hand from acceptance, automatically at Ready to dispatch) through Cloud Function `billPull` with the verification sync key. Details in the `op` CLAUDE.md. The order form is not affected.
