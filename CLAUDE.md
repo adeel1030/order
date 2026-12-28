@@ -89,6 +89,7 @@ The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in
 - **25/12/2026:** staff app preview226 (Home: "Batch & Labels"; labels are ordered from the printer on WhatsApp with the list of lab.maproductsindia.com; a window opened from another one no longer sends the page back when it is closed). Order form unchanged (round134).
 - **28/12/2026:** Office Pro bell deployed by the owner (`BELL-DEPLOY.bat`: Cloud Functions `officeBell`, `bellOrders`, `bellWork`, `bellCopy` + a locked Realtime Database with three times only). Staff app unchanged (preview226). Order form unchanged (round134).
 - **28/12/2026:** staff app preview227 (Nigrani: once one admin has seen a line it is seen for all admins; no pop-up messages when the app opens). Order form unchanged (round134).
+- **28/12/2026:** staff app preview228 (the admin chooses the work of the day, the plan and the TV show it first; the plan is as big as the work really done). Order form unchanged (round134); its tracking `etaDay` follows the plan, so an expected day can come later than before.
 
 ## 4. Open idea
 - **Staff app Tally bills (built in preview193, ROUND 168):** OMS sends party + items to the office (PDF) software (by hand from acceptance, automatically at Ready to dispatch) through Cloud Function `billPull` with the verification sync key. Details in the `op` CLAUDE.md. The order form is not affected.
