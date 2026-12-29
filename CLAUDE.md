@@ -91,6 +91,7 @@ The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in
 - **28/12/2026:** staff app preview227 (Nigrani: once one admin has seen a line it is seen for all admins; no pop-up messages when the app opens). Order form unchanged (round134).
 - **28/12/2026:** staff app preview228 (the admin chooses the work of the day, the plan and the TV show it first; the plan is as big as the work really done). Order form unchanged (round134); its tracking `etaDay` follows the plan, so an expected day can come later than before.
 - **29/12/2026:** staff app preview229 (Home: the work of the day and the plan in one card that opens and closes; every dropdown is the app's own). Order form unchanged (round134).
+- **29/12/2026:** staff app preview230 (attendance only on the factory Wi-Fi, a switch for the admin, off by default; new Cloud Functions `attMark` / `attWifi` + attendance rules, deployed by the owner with `ATTENDANCE-WIFI-DEPLOY.bat`). Order form unchanged (round134).
 
 ## 4. Open idea
 - **Staff app Tally bills (built in preview193, ROUND 168):** OMS sends party + items to the office (PDF) software (by hand from acceptance, automatically at Ready to dispatch) through Cloud Function `billPull` with the verification sync key. Details in the `op` CLAUDE.md. The order form is not affected.
