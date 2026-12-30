@@ -100,6 +100,7 @@ The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in
 - **30/12/2026:** attendance by face deployed by the owner (`FACE-DEPLOY.bat`). Staff app unchanged (preview235). Order form unchanged (round134).
 - **30/12/2026:** staff app preview236 (attendance by face: the head may move to any side; a waved photo is refused). Order form unchanged (round134).
 - **30/12/2026:** staff app preview237 ("Not coming today": staff mark their own absence from anywhere, with a reason; two big attendance buttons at the start; the admin sees who a manager marked; `attMark` / `attFace` / attendance rules changed, deployed by the owner with `ABSENT-DEPLOY.bat`). Order form unchanged (round134).
+- **30/12/2026:** staff app preview238 (admin: the Attendance list is one short line a day that opens, for 7, 15 or 30 days). Order form unchanged (round134).
 
 ## 4. Open idea
 - **Staff app Tally bills (built in preview193, ROUND 168):** OMS sends party + items to the office (PDF) software (by hand from acceptance, automatically at Ready to dispatch) through Cloud Function `billPull` with the verification sync key. Details in the `op` CLAUDE.md. The order form is not affected.
