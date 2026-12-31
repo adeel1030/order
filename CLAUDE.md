@@ -103,6 +103,7 @@ The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in
 - **30/12/2026:** staff app preview238 (admin: the Attendance list is one short line a day that opens, for 7, 15 or 30 days). Order form unchanged (round134).
 - **30/12/2026:** staff app preview239 (live camera for the admin with sound; the TV shows that the admin is listening). Order form unchanged (round134).
 - **30/12/2026:** staff app preview240 (no red sign on the factory TV while the admin uses Live camera). Order form unchanged (round134).
+- **31/12/2026:** staff app preview241 (face attendance works on the slow TV PC: "Hold your head there"). Order form unchanged (round134).
 
 ## 4. Open idea
 - **Staff app Tally bills (built in preview193, ROUND 168):** OMS sends party + items to the office (PDF) software (by hand from acceptance, automatically at Ready to dispatch) through Cloud Function `billPull` with the verification sync key. Details in the `op` CLAUDE.md. The order form is not affected.
