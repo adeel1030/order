@@ -114,6 +114,7 @@ The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in
 - **02/01/2027:** staff app preview249 (Cartons tab for the manager and the packers; the manager can correct a label's item / batch, not delete or print labels; rules in the same `CARTON2-DEPLOY.bat`). Order form unchanged (round134).
 - **02/01/2027:** staff app preview250 (carton process simpler: the loose box says its next step, the first 7 days packers may label old cases themselves, carton buttons only on the Cartons tab). Order form unchanged (round134).
 - **02/01/2027:** staff app preview251 (Cartons tab: today's work, carton stock against the app stock with the difference and its reason, one count per item; loose box pieces not typed). Order form unchanged (round134).
+- **02/01/2027:** staff app preview252 (label window: the rest loose on the shelf; admin: "Only loose" items). Order form unchanged (round134).
 
 ## 4. Open idea
 - **Staff app Tally bills (built in preview193, ROUND 168):** OMS sends party + items to the office (PDF) software (by hand from acceptance, automatically at Ready to dispatch) through Cloud Function `billPull` with the verification sync key. Details in the `op` CLAUDE.md. The order form is not affected.
