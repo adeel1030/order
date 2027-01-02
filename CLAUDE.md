@@ -108,6 +108,7 @@ The form does **not** read Firestore directly. It calls HTTPS Cloud Functions in
 - **01/01/2027:** staff app preview243 (face attendance easier for the people who got stuck; a face can be saved at the TV; the admin sees today's tries without a mark; `attFace` changed, deployed by the owner the same day with `FACE-TV-DEPLOY.bat`). Order form unchanged (round134).
 - **01/01/2027:** staff app preview244 (face attendance: the TV marks at the first clear look and checks for a blink; faces are saved only with the TV's camera; `attFace` changed, deployed by the owner the same day with `FACE-BLINK-DEPLOY.bat`). Order form unchanged (round134).
 - **01/01/2027:** staff app preview245 (the factory TV was slow to show changes: the face camera's engines now free their memory a minute after the camera goes off). Order form unchanged (round134).
+- **02/01/2027:** staff app preview246 (faster camera scanning on every phone, also through shiny plastic; carton stock: a label on every case at packing, the item comes from the label at Ready to Dispatch, every box scanned before Processed & Dispatched, godown check for admin and manager; Firestore rules changed, deployed by the owner with `CARTON-DEPLOY.bat`). Order form unchanged (round134).
 
 ## 4. Open idea
 - **Staff app Tally bills (built in preview193, ROUND 168):** OMS sends party + items to the office (PDF) software (by hand from acceptance, automatically at Ready to dispatch) through Cloud Function `billPull` with the verification sync key. Details in the `op` CLAUDE.md. The order form is not affected.
